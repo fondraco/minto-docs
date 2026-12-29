@@ -18,8 +18,10 @@ check, and creates the interns with their CV attached.
 - The files must be PDFs, up to 20 MB each and 25 at a time.
 
 <Note>
-Minto sends the text of each CV to an AI service (Claude, by Anthropic) to find
-the person's name and contact details.
+As soon as you add a file, Minto sends its text to an AI service (Claude, by
+Anthropic) to find the person's name, contact details and links. This also happens
+for CVs you then leave out. With **AI CV Insights** on, it happens for every PDF you
+upload to an intern as a **CV**, too.
 </Note>
 
 ## Import the CVs
@@ -36,15 +38,20 @@ the person's name and contact details.
   </Step>
   <Step title="Check every row">
     Correct the **First name**, **Last name**, **Email** and **Phone** where
-    needed. A last name is required. A warning sign means that Minto couldn't find
-    the email or phone in the document, so check it carefully.
+    needed. A last name is required. A warning sign means that Minto isn't sure the
+    email or phone is the intern's own. It can belong to a teacher or an employer,
+    so check it in the CV.
   </Step>
   <Step title="Leave out who you don't want">
     Clear the checkbox of any row you don't want to create.
   </Step>
   <Step title="Create the interns">
     Select **Create** with the number of interns, for example **Create 5
-    interns**, then select **Done**.
+    interns**.
+  </Step>
+  <Step title="Check the result">
+    A red mark means that this intern wasn't created. The reason is next to it.
+    Select **Done**.
   </Step>
 </Steps>
 
@@ -52,7 +59,8 @@ the person's name and contact details.
 
 The new interns are on the internship, each with their CV under **Documents**.
 They're still selected in the list, so you can select **Set field of expertise**
-to give all of them the same field.
+to give all of them the same field. The internship needs a field of expertise for
+this.
 
 Minto doesn't read the school, nationality, birthdate or field of expertise. Add
 those yourself. See
@@ -71,5 +79,8 @@ The file is damaged or protected. Ask for a new one, or
 **"Only PDF files up to 20 MB can be imported."**
 Save Word files as PDF first.
 
+**"Another dropped file has the same name."**
+Rename one of the two files and add it again.
+
 **The name is empty.**
-Minto couldn't find it. Type it in the row.
+Minto couldn't find it, for example because the CV is a scan. Type it in the row.

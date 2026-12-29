@@ -18,7 +18,8 @@ copy or forward anything, and your team works from the same history.
   accounts and Gmail don't work.
 
 <Warning>
-Your colleagues can read your synced emails unless you switch this off. See
+Your colleagues can read your synced emails until you switch this off, and you can
+only switch it off after connecting. Read
 [Who can see your emails](/reference/email-visibility) before you connect.
 </Warning>
 
@@ -36,7 +37,8 @@ Your colleagues can read your synced emails unless you switch this off. See
     then sends you back to Minto.
   </Step>
   <Step title="Optional: Keep your emails private">
-    Under **Sync settings**, switch off **Share my mail with the team**.
+    Do this as soon as you're back in Minto, because the first sync starts right
+    away. Under **Sync settings**, switch off **Share my mail with the team**.
   </Step>
   <Step title="Optional: Choose how far back to go">
     Minto starts with the last 90 days. Under **Sync mail from**, choose between
@@ -71,13 +73,28 @@ Use this for people whose emails should never be in Minto, such as your doctor o
 your bank.
 
 Under **Blocked addresses**, enter an address such as `name@example.com`, or a whole
-domain such as `*@example.com`. Then select **Block**. Emails from and to that
-address are removed from Minto and never synced again. Your Outlook doesn't change.
+domain such as `*@example.com`. Then select **Block**. Your mailbox's emails from, to
+or in copy to that address are removed from Minto and aren't synced again. Your
+Outlook doesn't change.
+
+A block only covers this one mailbox. If a colleague has the same email, their copy
+stays.
 
 ## Disconnect
 
 Select **Disconnect**. The emails that are already in Minto stay there. To remove
 them too, select **Also delete the mail this mailbox synced** before you confirm.
+Decide this now: later you can only delete them by connecting the same mailbox
+again.
+
+## Change to another mailbox
+
+Disconnect the current mailbox, then connect the new one.
+
+<Warning>
+When you connect a different mailbox, Minto deletes **all** emails from the old one,
+including those your team can read.
+</Warning>
 
 ## Result
 
@@ -99,13 +116,21 @@ then connect again.
 to it in Exchange, or sign in as the mailbox itself."**
 Ask your Microsoft administrator for Full Access to the shared mailbox.
 
-**"You signed in with a different Microsoft account, so nothing was changed."**
-To change to another mailbox, disconnect the current one first.
+**"You signed in with a different Microsoft account, so nothing was changed. To
+switch mailboxes, disconnect this one first, then connect the new one here."**
+Sign in with the account you connected before, or see
+[Change to another mailbox](#change-to-another-mailbox).
 
 **"Mailbox disconnected"**
-Microsoft no longer accepts the sign-in, for example after a password change.
-Select **Reconnect Microsoft 365**. Your synced emails are still there.
+You disconnected it, or Microsoft no longer accepts the sign-in, for example after a
+password change. Select **Reconnect Microsoft 365**. Your synced emails are still
+there.
+
+**The team mailbox has stopped.**
+The colleague who connected it may have left. Another Firm Admin has to connect it
+again.
 
 **An email is missing.**
 It's in another folder than Inbox or Sent Items, it's older than the period you
-chose, or its address is blocked.
+chose, or its address is blocked. Emails that are only between you and your
+colleagues are never copied.
