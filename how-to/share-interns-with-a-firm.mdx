@@ -1,128 +1,116 @@
 ---
 title: "Share interns with a host firm"
-description: "Send a firm a private link so they can review candidates and request the ones they want."
-last_reviewed: 2026-07-19
+description: "Send a firm a private link so they can look at your interns and request the ones they want."
+last_reviewed: 2026-12-29
 ---
 
-A share link gives a host firm a private URL where they can look through your
-unplaced interns and ask for the ones that suit them. It saves emailing CVs back
-and forth, and every request lands in Minto rather than in someone's inbox.
+A share link gives a host firm a private page with your unplaced interns. The firm
+looks at their profiles and CVs and requests the ones that suit it. You don't have
+to email CVs back and forth, and every request arrives in Minto.
 
-Each recipient at the firm gets their own URL, so you can see who looked at what.
+Each person at the firm gets their own link, so you can see who looked at what.
 
 ## Before you begin
 
-- Your plan must include **intern share links**. If the option isn't there, it's
-  a plan limit, not your role — any Firm Admin can check under **Settings** >
-  **Billing**.
-- The host firm must already exist and have at least one active employee to
-  send the link to.
-- The internship needs interns who aren't placed yet. A link with nothing to show
-  is no use to the firm.
+- Any role can create share links.
+- Your plan must include **Intern share links**. If you don't see **New share
+  link**, a Firm Admin can check the plan under **Settings** > **Billing**.
+- The firm must have at least one active employee in Minto. To send the link by
+  email from Minto, that person also needs an email address. See
+  [Manage a host firm](/how-to/manage-a-host-firm).
+- The internship must not have started, and needs interns without a place.
 
 ## Create the share link
 
 <Steps>
-  <Step title="Open the internship">
+  <Step title="Open the share links">
     In the sidebar, select **Internships**, select the internship, then select
-    **Share links**.
+    **Share links**. Select **New share link**.
   </Step>
-  <Step title="Start a new link">
-    Select **New share link**.
+  <Step title="Choose the firm and the people">
+    Select **Firm** and type the firm's name. Then choose one or more people under
+    **Recipients**.
   </Step>
-  <Step title="Choose the firm and who receives it">
-    Choose the firm under **Firm**, then choose one or more people under
-    **Recipients**. Recipients only become selectable once you've picked a firm.
+  <Step title="Choose which interns they see">
+    - **All currently unassigned** stays up to date by itself. New interns without
+      a place appear, and interns who get a place disappear.
+    - **Pick specific interns** shows only the interns you choose. They also
+      disappear once they have a place.
 
-    Everyone chosen gets their own private URL.
+    You can't change this choice later.
   </Step>
-  <Step title="Decide which interns they see">
-    Choose one:
-
-    - **All currently unassigned** keeps itself up to date. Interns drop off the
-      moment they're placed, and newly added unplaced interns appear on their
-      own. You don't have to re-share.
-    - **Pick specific interns** fixes the shortlist. Nobody new is ever added
-      to it.
-
-    Either way, an intern disappears from the link once they're placed —
-    "pick specific" freezes *which* interns can appear, not whether a placed one
-    stays visible. Prefer the first unless you have a reason to show a shortlist.
+  <Step title="Set the expiry">
+    Under **Expires**, choose **7d**, **14d**, **30d**, **Until start** or a date. The
+    link works until the end of that day, and never longer than the start of the
+    internship. **Until start** needs an exact arrival date.
   </Step>
-  <Step title="Set an expiry">
-    Choose one of the presets or pick a date. If the internship has a start
-    date you'll also see **Until start**, and any preset landing on or after
-    that start is hidden — so close to departure the only choices may be **7d**
-    and **Until start**.
-
-    The default comes from your organization's share link settings.
-  </Step>
-  <Step title="Optional: add a note">
-    Under **Note**, write a message for the recipients. Markdown works, and
-    **Preview** shows how it'll look.
+  <Step title="Optional: Add a note">
+    Write a short message to the firm. Use plain text: formatting such as bold
+    isn't shown on the firm's page, even though **Preview** shows it.
   </Step>
   <Step title="Create it">
     Select **Create share link**.
   </Step>
 </Steps>
 
-<Frame caption="Creating a share link. The intern selection mode is the decision that matters most.">
+<Frame caption="Creating a share link. The interns you choose here can't be changed later.">
   <img
     src="/images/screens/create-share-link.png"
-    alt="The Create share link dialog showing firm and recipient pickers, the two intern selection modes, expiry options and an optional note."
+    alt="The Create share link dialog in Minto with firm, recipients, the two ways to choose interns, expiry and a note."
   />
 </Frame>
+
+## Send the link
+
+Minto doesn't send the link by itself. After you create it, select one of these next
+to each person, then select **Done**:
+
+- **Email** opens an email with the person's link already in the text. Check it,
+  then select **Send**. It's only there if the person has an email address. See
+  [Write and answer emails](/how-to/write-an-email).
+- **Copy** copies the link, so you can paste it into your own message.
+
+Always send people their own link. Whoever opens a link counts as that person.
+**Copy all** copies everyone's links at once, so don't send that text to the firm.
+
+You can come back to this later: open the share link and select **Recipients**. There
+the button is called **Copy link**.
 
 ## Result
 
-Each recipient gets their own URL, shown in the dialog for you to copy and send
-— Minto doesn't email it for you.
+The link appears under **Share links** on the internship and on the firm's page.
+When the firm requests an intern, you get a notification and an email. See
+[Answer a host firm's request](/how-to/answer-an-intern-request).
 
-From that link they can see the interns you shared and request the ones they
-want. [Review candidates you've been sent](/for-firms/review-shared-candidates)
-describes the page from their side, and is worth sending along with the link.
+To help the firm, you can also send them
+[Review interns you've been offered](/for-firms/review-shared-candidates), which
+explains the page from their side.
 
-## What happens when a firm requests an intern
+## What the firm sees of each intern
 
-By default a request arrives as **pending** and nothing changes until someone on
-your team acts on it. Open the share link and select **Approve** to assign the
-intern to that firm, or decline it.
+- name and photo
+- fields of expertise
+- LinkedIn and other links
+- documents of the type **CV** and **Cover letter**
 
-You can change this under **Settings** > **Share links**:
-
-| Auto-approve | What happens |
-|---|---|
-| **Off** (default) | Requests stay pending until a colleague approves them. Safer — you keep the final say on every placement. |
-| **On** | The intern is assigned to the firm as soon as the recipient submits. Faster for firms you trust, but there's no review step. |
-
-Auto-approve is a single organization-wide setting read at the moment a
-recipient submits — not something fixed per link. Switching it on makes every
-existing link auto-approve from then on, including ones sent months ago.
-Requests already pending stay pending until you handle them.
-
-<Frame caption="Default expiry pre-fills new links. Auto-approve is live and applies to every link, including ones already sent.">
-  <img
-    src="/images/screens/settings-share-links.png"
-    alt="The share links settings page showing default expiry in days and the auto-approve recipient requests option."
-  />
-</Frame>
+The firm doesn't see the intern's email, phone, birthdate or nationality, or any
+other document. It does see your name, email and phone if you created the link, so
+that it can ask you questions.
 
 ## Troubleshooting
 
 **"No interns are unassigned right now, so this link would show nothing."**
-Every intern on this internship is already placed. Add more interns, or use
-**Pick specific interns** if you want to show someone who's already assigned.
+Every intern on this internship has a place. Placed interns can't be offered. Add
+more interns first.
 
 **"No active employees on this firm."**
-Nobody at the firm is recorded, or everyone recorded has been deactivated. Add
-someone to the firm first.
+Add someone under **Employees** on the firm's page.
 
-**A recipient says their link has stopped working.**
-It's expired or been revoked. Expiry is fixed when the link is created —
-changing your default expiry later doesn't extend links already sent. Create a
-new one.
+**"This internship started on… you can't create one for this internship
+anymore."**
+Share links only work before an internship starts.
 
-**You want to stop sharing early.**
-Revoke the link. Recipients lose access immediately. Pending requests stay on
-file but can no longer be approved — only rejected — so handle anything
-outstanding before revoking.
+**A message says the firm already has an active share link.**
+You can still create a second one, but it's usually better to add the person to
+the link that's already there. See
+[Manage a share link](/how-to/manage-a-share-link).

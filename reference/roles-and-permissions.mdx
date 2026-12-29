@@ -1,105 +1,91 @@
 ---
 title: "Roles and permissions"
 description: "What each role can do, and why a colleague might not see a page you can see."
-last_reviewed: 2026-07-19
+last_reviewed: 2026-12-29
 ---
 
-Roles gate **administrative** actions — settings, billing, employees. Day-to-day
-work is open to everyone.
+Roles only control **administration**: settings, billing and employees. The daily
+work is open to everyone in your organization.
 
-People can hold more than one role — you can tick several when inviting. Whoever
-signs your organization up gets Firm Admin.
+A person can have several roles, or none. Whoever signs your organization up is a
+Firm Admin.
 
 ## The roles
 
-These are the roles for a placement agent. An organization that is also a
-sending organization has a second set — Teacher and Companion — alongside them.
-
 | Role | What it's for |
 |---|---|
-| **Firm Admin** | Full administrative access to manage the firm, employees and settings. |
-| **Coordinator** | Coordinates internship logistics and can be assigned placements. |
-| **Operations** | Accompanies interns at events, arrivals and departures, including airport pickup. |
+| **Firm Admin** | Full access, including settings, employees and billing. Shown as **Admin** in the list of employees. |
+| **Coordinator** | Coordinates internships. |
+| **Operations** | Goes with interns to events, arrivals and departures. |
 
-Roles are set when you invite someone, and can be changed afterwards from
-**Settings** > **Employees**.
+Coordinator and Operations have the same permissions. The names tell your team who
+does what.
 
 ## What everyone can do
 
-Every role can do the core work. There's no role that only reads.
-
-- View internships, interns, host firms and organizations
-- Create and edit internships
-- Add interns to an internship and place them with host firms
-- Add and edit host firms
-- Connect sending organizations
-- Create, revoke and manage share links, and approve or decline intern requests
+- create, edit, approve and delete internships
+- add, edit and delete interns, and place them with host firms
+- add and edit host firms and sending organizations
+- log, change and delete calls
+- create and stop share links, and answer requests
+- connect their own mailbox, and write emails
+- create their own email templates and signature
+- export placements to Excel
 
 <Note>
-This surprises people who expect Operations staff to be read-only. If you need
-someone who can look but not change, Minto can't express that today — the
-narrowest role still has full day-to-day access.
+There's no role that can only read. If someone shouldn't change anything, Minto
+can't limit that today.
 </Note>
 
 ## What only Firm Admins can do
 
-| Task |
-|---|
-| Invite colleagues and change their roles |
-| Edit the company profile and settings |
-| Manage billing and the plan |
-| Change share link defaults (expiry, auto-approve) |
-| Merge duplicate placeholder organizations and branches |
-
-Three of these are only enforced when saving: **Employees**, **Company** and
-**Share links** all open for anyone who navigates to them, and only refuse on
-save. So "I can see the page" doesn't mean "I have the role".
-
-The one exception is the **Pending Invitations** panel on the Employees page,
-which refuses to load at all without the role.
-
-## Plan limits are not roles
-
-Some things are gated by your **plan**, not your role. A Firm Admin on a plan
-without the feature can't do these either:
-
-| Capability | Requires |
+| Task | Where |
 |---|---|
-| Share links | Intern share links |
-| Editing your own fields of expertise | Manage fields of expertise |
-| API tokens | API access |
-| Custom branding | Custom branding |
+| Invite, deactivate and reactivate colleagues, and change their roles | **Settings** > **Employees** |
+| Change the company details, time zone and logo, or delete the organization | **Settings** > **Company** |
+| Change the plan and seats, and see invoices | **Settings** > **Billing** |
+| Change the defaults for share links | **Settings** > **Share links** |
+| Connect and manage the team mailbox | **Settings** > **Mailbox** |
+| Create and change email templates for everyone | **Settings** > **Email templates** |
+| Change how firms are recommended | **Settings** > **Firm call policy** |
+| Merge sending organizations or branches | **Organizations** |
 
-The difference matters when you're troubleshooting. A **role** problem affects
-one person; a **plan** problem affects everyone in your organization, including
-administrators.
+**Billing** and **Firm call policy** are hidden from other roles. The other pages
+open for everyone, but only a Firm Admin can save.
 
-## Roles outside your organization
+## Features that depend on your organization
 
-The three roles above apply to your own staff. People at other organizations
-carry different roles, and you'll see these on their records rather than in your
-employees list:
+Some things don't depend on your role. If your organization doesn't have the
+feature, nobody has it, not even a Firm Admin.
 
-- At a **host firm** — a contact person, who you arrange placements with, and a
-  tutor, who supervises the intern day to day.
-- At a **sending organization** — a teacher, and a companion who travels with
-  the group.
+| Feature | What it's for |
+|---|---|
+| **Intern share links** | [Share interns with a host firm](/how-to/share-interns-with-a-firm) |
+| **Manage fields of expertise** | [Add your own fields](/how-to/manage-fields-of-expertise) |
+| **API access via PATs** | Tokens for connecting other tools |
+| **Custom branding / logo** | [Your logo in Minto and on share links](/how-to/set-up-your-company) |
+| **Smart CV Extraction** | Contact details and photo filled in from an uploaded CV |
+| **AI CV Insights** | [Import interns from CVs](/how-to/import-interns-from-cvs) |
+| **Outlook mailbox sync** | [Emails in Minto](/how-to/connect-your-mailbox) |
 
-You don't assign these from your employees list. They belong to the firm or
-organization record.
+The first five depend on your **plan**. A Firm Admin sees them under **Settings** >
+**Billing**. Minto switches on **AI CV Insights** and **Outlook mailbox sync** for
+each organization, so ask Minto support for them.
 
-## Changing someone's role
+## People outside your organization
 
-Change the role from **Settings** > **Employees** rather than re-inviting the
-person. Re-inviting an existing colleague doesn't create a second account and
-doesn't change their access.
+People at host firms and sending organizations are contacts, not users with a role.
+On a firm's workplace, you can mark someone as **Contact Person** or **Tutor**. See
+[Manage a host firm](/how-to/manage-a-host-firm).
 
-The API honours a role change immediately, but the app keeps the old roles until
-the person signs out and back in. Ask them to do that after any change.
+## Troubleshooting
 
-<Frame caption="Each colleague's role appears in the Permissions column of the employees list.">
-  <img
-    src="/images/screens/settings-employees.png"
-    alt="The Minto employees settings page listing colleagues with their roles in the Permissions column."
-  />
-</Frame>
+**A colleague doesn't see a page that you see.**
+If it's **Billing** or **Firm call policy**, they aren't a Firm Admin. If you
+changed their role today, ask them to sign out and back in.
+
+**Nobody in your organization sees a feature.**
+Your organization doesn't have it. Check the table of features.
+
+**Saving fails although you can open the page.**
+The page is open to everyone, but only a Firm Admin can save.

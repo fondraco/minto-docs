@@ -1,89 +1,83 @@
 ---
 title: "Connect a sending organization"
-description: "Link the school or agency sending you students, or create a placeholder for one."
-last_reviewed: 2026-07-19
+description: "Link the school or agency that sends you interns, or create a record for one that doesn't use Minto."
+last_reviewed: 2026-12-29
 ---
 
-Sending organizations are the schools and agencies abroad that send you
-students. Linking one lets you set it on internships and, when it has its own
-Minto account, lets both sides work from the same records.
+Sending organizations are the schools and agencies abroad that send you interns.
+Add them to Minto so you can choose them on your internships.
 
-There are two ways in, depending on whether they already use Minto.
+There are two ways, depending on whether they use Minto:
 
-<Columns cols={2}>
-  <Card title="Connect" icon="link">
-    They already use Minto. You exchange codes and both organizations are
-    linked to each other.
-  </Card>
-  <Card title="Create" icon="file-plus">
-    They don't use Minto yet. You create a placeholder to work with in the
-    meantime.
-  </Card>
-</Columns>
+- **They don't use Minto.** Create a record for them yourself. Minto calls it a
+  **simulated** organization. This is the usual case.
+- **They use Minto.** Connect to them with their connection code.
 
 ## Before you begin
 
-- Any role can connect an organization.
-- To connect, you need the organization's **connection code**. They'll find it
-  under their own **Settings** > **Company** and send it to you.
+- Any role can add a sending organization.
+- To connect, you need the organization's **connection code**. They find it under
+  **Settings** > **Company** and send it to you.
+
+## Create a simulated organization
+
+<Steps>
+  <Step title="Open the organizations list">
+    In the sidebar, select **Organizations**, then select **Create**.
+  </Step>
+  <Step title="Name it">
+    In **Name**, enter the name of the school or agency. Select a suggestion to
+    fill in the address, phone and website.
+  </Step>
+  <Step title="Save">
+    Select **Create**.
+  </Step>
+</Steps>
+
+You can also do this while you create an internship: select **Create simulated
+organization** in the list of organizations.
 
 ## Connect an organization that uses Minto
 
 <Steps>
   <Step title="Open the organizations list">
-    In the sidebar, select **Organizations**.
-  </Step>
-  <Step title="Start connecting">
-    Select **Connect**.
+    In the sidebar, select **Organizations**, then select **Connect**.
   </Step>
   <Step title="Enter their code">
-    Enter the code they gave you, then select **Connect**.
+    Enter the 10 characters, then select **Connect**.
   </Step>
 </Steps>
 
-The organization appears under **Sending Organizations** and can be chosen when
-you create an internship.
-
-## Create a placeholder instead
-
-Use this when the school hasn't registered with Minto. It behaves like a real
-sending organization for planning purposes — you can link it to internships and
-replace it later when they do register.
-
-<Steps>
-  <Step title="Open the organizations list">
-    In the sidebar, select **Organizations**.
-  </Step>
-  <Step title="Start creating">
-    Select **Create**.
-  </Step>
-  <Step title="Name it">
-    In **Name**, enter the school or agency's name, then select **Create**.
-  </Step>
-</Steps>
+One code is enough. You don't have to send them yours.
 
 ## Result
 
-The organization appears in your list. Filter with the **Sending Organizations**
-tab if the list is long.
+The organization appears in the list, and you can choose it when you create an
+internship. To see only sending organizations, use the **Type** filter.
 
-<Frame caption="Connected sending organizations appear in the organizations list.">
+<Frame caption="The organizations list. Simulated marks an organization you created yourself.">
   <img
     src="/images/screens/organizations-list.png"
-    alt="The Minto organizations list showing three connected sending organizations."
+    alt="The Minto organizations list showing sending organizations with their status, contacts and last internship."
   />
 </Frame>
 
+To add contacts and branches, see
+[Manage a sending organization](/how-to/manage-a-sending-organization).
+
 ## Troubleshooting
 
-**The code isn't accepted.**
-Minto tells you which of three things went wrong: *"No organization found with
-this code."*, *"Already connected to this organization."*, or *"Cannot connect
-to your own organization."* The first usually means a mistyped character.
+**"No organization found with this code."**
+A character is probably wrong. Ask them to copy the code again.
 
-A branch code works here too, not just the organization's own code.
+**"Already connected to this organization."**
+It's in your list already.
 
-**You created a placeholder and now they've registered.**
-Connect the real organization with their code, then move the internships across
-and remove the placeholder. Don't leave both — you'll end up recording the same
-partner twice.
+**"Cannot connect to your own organization."**
+You entered your own code. You need theirs.
+
+**You created a simulated organization, and now they use Minto.**
+Connect to the real one with their code, and use it for new internships. On
+internships that are approved and still open, you can change the sending
+organization under **Logistics**. You can't delete the simulated one or merge it
+into the real one, so it stays in your list.

@@ -2,7 +2,7 @@
   "$schema": "https://mintlify.com/docs.json",
   "theme": "mint",
   "name": "Minto",
-  "description": "Guides for placement agents running international student internships in Minto.",
+  "description": "Guides for placement agents running international internships in Minto.",
   "colors": {
     "primary": "#1447E6",
     "light": "#6E8CFF",
@@ -41,21 +41,58 @@
         "pages": [
           "how-to/add-a-host-firm",
           "how-to/manage-a-host-firm",
-          "how-to/connect-a-sending-organization"
+          "how-to/connect-a-sending-organization",
+          "how-to/manage-a-sending-organization"
         ]
       },
       {
-        "group": "Run an internship",
+        "group": "Set up an internship",
         "icon": "graduation-cap",
         "expanded": true,
         "pages": [
           "how-to/create-an-internship",
           "how-to/add-interns-to-an-internship",
+          "how-to/import-interns-from-cvs",
+          "how-to/complete-an-interns-profile"
+        ]
+      },
+      {
+        "group": "Find places for interns",
+        "icon": "map-pin",
+        "expanded": true,
+        "pages": [
           "how-to/log-a-recruitment-call",
-          "how-to/place-an-intern-with-a-firm",
+          "how-to/follow-up-on-calls",
           "how-to/share-interns-with-a-firm",
+          "how-to/manage-a-share-link",
+          "how-to/answer-an-intern-request",
+          "how-to/place-an-intern-with-a-firm",
+          "how-to/set-placement-dates-and-tutors",
+          "how-to/export-placements"
+        ]
+      },
+      {
+        "group": "Prepare the internship",
+        "icon": "list-checks",
+        "expanded": true,
+        "pages": [
+          "how-to/get-an-internship-ready",
           "how-to/record-travel-details",
-          "how-to/set-up-internship-logistics"
+          "how-to/set-up-internship-logistics",
+          "how-to/plan-events-and-courses",
+          "how-to/manage-an-internship"
+        ]
+      },
+      {
+        "group": "Emails",
+        "icon": "mail",
+        "expanded": true,
+        "pages": [
+          "how-to/connect-your-mailbox",
+          "how-to/write-an-email",
+          "how-to/create-email-templates",
+          "how-to/find-an-internships-emails",
+          "how-to/save-contacts-from-emails"
         ]
       },
       {
@@ -65,6 +102,8 @@
         "pages": [
           "how-to/invite-your-team",
           "how-to/set-up-your-company",
+          "how-to/change-your-plan",
+          "how-to/manage-fields-of-expertise",
           "how-to/update-your-account",
           "how-to/connect-an-ai-assistant"
         ]
@@ -80,10 +119,14 @@
         "group": "Reference",
         "icon": "book-open",
         "pages": [
+          "reference/internships-list",
           "reference/internship-statuses",
           "reference/internship-phases",
           "reference/firm-recommendations",
-          "reference/roles-and-permissions"
+          "reference/email-visibility",
+          "reference/notifications",
+          "reference/roles-and-permissions",
+          "reference/seats"
         ]
       }
     ]

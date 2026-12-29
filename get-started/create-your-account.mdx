@@ -1,128 +1,132 @@
 ---
 title: "Create your account"
 description: "Sign up, confirm your email, and set your organization up in Minto."
-last_reviewed: 2026-07-20
+last_reviewed: 2026-12-29
 ---
 
-Setting up takes three things: creating an account, confirming your email
-address, and answering a few questions about your organization. Ten minutes,
-and you don't need a card unless you choose a paid plan.
+To start with Minto, you create an account, confirm your email address, and answer
+a few questions about your organization. You only need a card if you choose a paid
+plan.
+
+If a colleague invited you, see
+[If a colleague invited you](#if-a-colleague-invited-you) first.
 
 <Note>
-Minto currently supports **placement agents** — agencies that place interns at
-host firms. Sending organizations, host firms and interns appear as options
-when you sign up, but are marked "Coming soon" and can't complete setup yet.
+Minto is open to **placement agents**: agencies that place interns at host firms.
+Sending organizations, host firms and interns can't sign up yet.
 </Note>
 
 ## Create the account
 
 <Steps>
   <Step title="Open the sign-up page">
-    Select **Sign up** from the sign-in page.
+    On the sign-in page, select **Sign up**.
   </Step>
   <Step title="Enter your details">
-    Enter your work **Email** and choose a **Password**, then confirm it.
-
-    The password needs at least **8 characters, including an uppercase letter, a
-    lowercase letter and a digit**. The form itself will let a shorter one
-    through and the server then rejects it, so use eight or more from the start.
+    Enter your work **Email** and a **Password**, then confirm the password. It
+    needs at least 8 characters, with an uppercase letter, a lowercase letter and a
+    number.
   </Step>
   <Step title="Agree to the terms">
-    Select **I agree with the Terms of Service**. You can't continue without it.
+    Select the **I agree with the Terms of Service** checkbox.
   </Step>
   <Step title="Submit">
-    Select **Create account**. Minto emails you a confirmation link.
+    Select **Create account**.
+  </Step>
+  <Step title="Confirm your email">
+    Open the link that Minto sends you, then select **Sign in**. You can't sign in
+    before you confirm.
   </Step>
 </Steps>
 
-<Frame caption="The sign-up form. The password rules aren't shown, so use eight or more characters from the start.">
+<Frame caption="The sign-up form.">
   <img
     src="/images/screens/register.png"
     alt="The Minto sign-up page with email, password and confirm password fields, a Terms of Service checkbox, and a Create account button."
   />
 </Frame>
 
-## Confirm your email
-
-Open the link in the email. **You can't sign in until you do** — an unconfirmed
-account is rejected at the sign-in page rather than being let in with a warning.
-
-If it hasn't arrived, check your spam folder.
-
 ## Set up your organization
 
-The first time you sign in, Minto walks you through a short wizard. Nothing here
-is permanent — everything can be changed later under **Settings**.
+The first time you sign in, Minto asks a few questions.
 
 <Steps>
-  <Step title="What brings you to Minto?">
-    Choose **Placement agent**.
-
-    The other three options are marked **Coming soon**. Picking one tells you
-    Minto isn't ready for that yet rather than letting you continue.
+  <Step title="Say what brings you to Minto">
+    On **Placement agent**, select **Continue**.
   </Step>
-  <Step title="About you">
-    Your **First name**, **Last name**, and optionally a **Phone** number.
+  <Step title="Tell Minto about you">
+    Enter your **First name** and **Last name**, then select **Continue**.
   </Step>
-  <Step title="Your business">
-    Your **Business name**, **Country**, and **Address**. Pick the country
-    first — the address search needs it before it can offer suggestions.
+  <Step title="Tell Minto about your business">
+    Enter your **Business name**, **Billing email**, **Country** and **Address**.
+    Choose the country first, so Minto can suggest addresses. Check it carefully:
+    you can't change the country later. Select **Continue**.
   </Step>
   <Step title="Pick a plan">
-    Choose the free plan with **Get started**, or a paid one with **Start a
-    trial** — the button names the trial length the plan offers.
-
-    A paid plan sends you to Stripe to enter card details. See below for what
-    happens if you change your mind there.
+    To start free, select **Get started**. For a paid plan, choose the **Interns per
+    month**, then select the button on the plan.
   </Step>
-  <Step title="Invite your team">
-    Add colleagues by email address, or skip and do it later from **Settings** >
-    **Employees**.
+  <Step title="Optional: Invite your team">
+    Enter each colleague's email and select **Add**. Or select **Skip for now**.
+  </Step>
+  <Step title="Finish">
+    Select **Finish setup**, or **Finish & invite** if you added colleagues. If you
+    chose a paid plan, you now enter your card at Stripe.
   </Step>
 </Steps>
 
-You land on your dashboard, with an empty organization ready to use.
+Colleagues you invite here have no role at first. Give them one later under
+**Settings** > **Employees**.
 
-## What you get, and what happens if you abandon payment
+## Result
 
-Your organization is created with a **free subscription before you ever reach
-Stripe**. That's deliberate: if you pick a paid plan and then close the Stripe
-page, you land on your dashboard with a working free account rather than a
-half-created organization. Upgrade later from **Settings** > **Billing**.
+Your organization is ready. On the free plan, you're on the **Internships** page.
+After paying for a plan, you're under **Settings** > **Billing**.
 
-The free plan covers the whole workflow — internships, interns, host firms,
-placements and calls. Paid plans add share links, higher intern limits, API
-access and custom branding. See
-[Roles and permissions](/reference/roles-and-permissions) for which capabilities
-depend on the plan.
+If you leave the payment page without paying, you aren't charged. Your organization
+is still there: sign in again to use it.
+
+## What to do first
+
+1. [Set up your company](/how-to/set-up-your-company), and save the time zone.
+2. [Invite your team](/how-to/invite-your-team).
+3. [Add your host firms](/how-to/add-a-host-firm).
+4. [Create your first internship](/how-to/create-an-internship).
 
 ## If a colleague invited you
 
-You don't create an organization — you join theirs.
+You don't create an organization. You join theirs.
 
-Sign up with **the address the invitation was sent to**. When you first sign in,
-Minto notices the pending invitation and offers it to you before the setup
-wizard, so accept it there. You'll land in your colleague's organization with
-whatever roles they gave you.
+<Steps>
+  <Step title="Open the invitation">
+    Select the link in the invitation email.
+  </Step>
+  <Step title="Sign up">
+    Sign up with the address the invitation was sent to, and confirm your email.
+  </Step>
+  <Step title="Accept">
+    After you sign in, select **Accept** under **You have a pending invitation**.
+  </Step>
+</Steps>
 
-Signing up with a different address means Minto can't match the invitation, and
-you'll be walked through creating a separate organization instead. If that
-happens, ask them to re-send the invitation to the address you actually used.
+<Warning>
+Don't select **Set up my own organization instead**. Once you have your own
+organization, this account can't join another one.
+</Warning>
 
 ## Troubleshooting
 
-**You can't sign in after signing up.**
-The email isn't confirmed yet. Open the link in the confirmation email first.
+**"Please verify your email to sign in."**
+Open the link in the confirmation email first. If you can't find it, check your spam
+folder, or select **Resend verification email** under the message.
 
-**The password is rejected even though the form accepted it.**
-It needs at least 8 characters with an uppercase letter, a lowercase letter and
-a digit.
+**"A user with this email already exists."**
+You already have an account. Sign in, or select **Forgot your password?**
 
-**You picked the wrong type of organization.**
-Only placement agent completes setup today, so if you chose another you'll have
-been stopped rather than set up wrongly. Go back and choose **Placement agent**.
+**"Account is temporarily locked. Please try again later."**
+The password was wrong five times. Wait five minutes.
 
-**You were invited but ended up with your own empty organization.**
-You signed up with a different address than the invitation went to. Ask your
-colleague to cancel the old invitation and send a new one to the address you
-used.
+**You were invited, but you're in your own empty organization.**
+You signed up with another address, or you didn't accept the invitation. This
+account can't join your colleague's organization any more. Ask them to invite
+another email address of yours, then sign up with that one.
