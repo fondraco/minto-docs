@@ -14,8 +14,10 @@ exactly what you see. Today the connection is read-only; Claude can't change any
 - Any role can connect an assistant. Claude gets the same access you have, no more.
 - Your plan must include **API access**. A Firm Admin can check this under
   **Settings** > **Billing**.
-- You need Claude — either [Claude.ai](https://claude.ai) (web or desktop app) or
-  Claude Code in a terminal.
+- You need Claude: [Claude.ai](https://claude.ai) in the browser, the desktop app, or Claude
+  Code in a terminal.
+- If your organization uses Claude Team or Enterprise, an Owner there has to add Minto
+  first. On the free Claude plan, you can add one connector.
 
 ## Create a token
 
@@ -29,15 +31,15 @@ The token is what Claude uses to act as you. Treat it like a password.
     Select **Generate**.
   </Step>
   <Step title="Name it">
-    In **Name**, enter something you'll recognise later, such as "Claude".
+    In **Name**, enter something you recognize later, such as "Claude".
   </Step>
   <Step title="Keep it read-only">
     Leave the **Read-only** checkbox selected. Claude only reads from Minto, so it
     doesn't need more.
   </Step>
   <Step title="Choose how long it lives">
-    In **Expires**, choose a period. When it runs out, Claude stops working until you
-    connect again with a new token.
+    In **Expires**, choose 30 days, 90 days, 1 year or **Never**. When the token runs
+    out, Claude stops working until you connect again with a new one.
   </Step>
   <Step title="Generate and copy it">
     Select **Generate**, then select **Copy**. The token starts with `mnt_pat_` and is
@@ -53,12 +55,13 @@ The token is what Claude uses to act as you. Treat it like a password.
 
 <Steps>
   <Step title="Add a connector">
-    In Claude, open **Settings**, select **Connectors**, then select **Add custom
-    connector**.
+    In Claude, open the [connectors page](https://claude.ai/customize/connectors).
+    Select **+ Add**, then select **Add custom connector**.
   </Step>
   <Step title="Point it at Minto">
-    In **Name**, enter "Minto". In **URL**, enter
-    `https://mcp.myinternshiporganizer.com`, then select **Add**.
+    Enter the URL `https://mcp.myinternshiporganizer.com`, then select **Continue**.
+    Check that the name is "Minto". Under **Sign-in method**, choose **OAuth** and
+    **Automatic registration**, then select **Add**.
   </Step>
   <Step title="Authorize it">
     Select **Connect** next to the new connector. A page titled **Connect to Minto**
@@ -77,6 +80,13 @@ claude mcp add --transport http minto https://mcp.myinternshiporganizer.com/mcp 
 
 Restart Claude Code. Running `/mcp` lists **minto** as connected.
 
+## Disconnect
+
+To end Claude's access, revoke the token. In the sidebar, select **Settings**, then
+select **API Tokens**. At the end of the token's row, select **Revoke** (the trash
+icon), then select **Revoke** to confirm. Claude stops working immediately; you don't
+need to change anything on the Claude side.
+
 ## Result
 
 Start a new conversation and ask a question about your data. Claude names the Minto
@@ -88,13 +98,7 @@ Questions that work well:
 
 - "Which internships are approved but have no interns assigned yet?"
 - "List our calls to host firms in Berlin this month and how they went."
-- "Which sending organizations do we work with in the IT field of expertise?"
-
-## Disconnect
-
-To cut Claude's access, revoke the token. In the sidebar, select **Settings**, then
-**API Tokens**, then select **Revoke** on the token. Claude stops working immediately;
-you don't need to change anything on the Claude side.
+- "Which interns have no LinkedIn profile yet?"
 
 ## Troubleshooting
 
@@ -103,11 +107,12 @@ Your plan doesn't include API access, so you can't generate a token. Ask a Firm 
 to change the plan under **Settings** > **Billing**.
 
 **"Invalid token. Paste a Minto PAT starting with mnt_pat_..."**
-The Connect to Minto page didn't recognise what you pasted. Copy the whole token,
+The Connect to Minto page didn't recognize what you pasted. Copy the whole token,
 including the `mnt_pat_` prefix, with no spaces around it.
 
 **Claude says Minto returned 401.**
-The token has expired or was revoked. Generate a new one and connect again.
+The token has expired, was revoked, or wasn't copied in full. Minto accepts a wrong token
+when you connect and only refuses it later. Generate a new one and connect again.
 
 **Claude says no host firm, colleague or field of expertise matches a name.**
 Claude asked Minto for a name that doesn't exist as written, and Minto replied with
