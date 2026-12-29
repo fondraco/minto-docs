@@ -1,7 +1,7 @@
 ---
 title: "Connect an AI assistant"
 description: "Let Claude answer questions about your internships, host firms, interns and calls using your own Minto access"
-last_reviewed: 2026-09-03
+last_reviewed: 2026-12-29
 ---
 
 Connect Claude to Minto and ask it questions in plain language — "which internships
@@ -11,8 +11,9 @@ exactly what you see. Today the connection is read-only; Claude can't change any
 
 ## Before you begin
 
-- You need a Minto account. Any signed-in user can connect an assistant; Claude gets
-  the same access you have, no more.
+- Any role can connect an assistant. Claude gets the same access you have, no more.
+- Your plan must include **API access**. A Firm Admin can check this under
+  **Settings** > **Billing**.
 - You need Claude — either [Claude.ai](https://claude.ai) (web or desktop app) or
   Claude Code in a terminal.
 
@@ -30,6 +31,10 @@ The token is what Claude uses to act as you. Treat it like a password.
   <Step title="Name it">
     In **Name**, enter something you'll recognise later, such as "Claude".
   </Step>
+  <Step title="Keep it read-only">
+    Leave the **Read-only** checkbox selected. Claude only reads from Minto, so it
+    doesn't need more.
+  </Step>
   <Step title="Choose how long it lives">
     In **Expires**, choose a period. When it runs out, Claude stops working until you
     connect again with a new token.
@@ -37,6 +42,10 @@ The token is what Claude uses to act as you. Treat it like a password.
   <Step title="Generate and copy it">
     Select **Generate**, then select **Copy**. The token starts with `mnt_pat_` and is
     shown only once — if you lose it, generate a new one.
+  </Step>
+  <Step title="Close the window">
+    Paste the token somewhere safe, then select **I've saved my token**. The window
+    doesn't close any other way.
   </Step>
 </Steps>
 
@@ -88,6 +97,10 @@ To cut Claude's access, revoke the token. In the sidebar, select **Settings**, t
 you don't need to change anything on the Claude side.
 
 ## Troubleshooting
+
+**"Upgrade required"**
+Your plan doesn't include API access, so you can't generate a token. Ask a Firm Admin
+to change the plan under **Settings** > **Billing**.
 
 **"Invalid token. Paste a Minto PAT starting with mnt_pat_..."**
 The Connect to Minto page didn't recognise what you pasted. Copy the whole token,
