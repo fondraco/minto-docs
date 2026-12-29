@@ -1,6 +1,6 @@
 ---
 title: "Roles and permissions"
-description: "What each role can do, and why a colleague might not see a page you can see."
+description: "What each role can do, and why a colleague might not see a page you can see"
 last_reviewed: 2026-12-29
 ---
 
@@ -26,11 +26,13 @@ does what.
 - create, edit, approve and delete internships
 - add, edit and delete interns, and place them with host firms
 - add and edit host firms and sending organizations
-- log, change and delete calls
+- log, change and delete calls, also those of colleagues
 - create and stop share links, and answer requests
 - connect their own mailbox, and write emails
 - create their own email templates and signature
 - export placements to Excel
+- add, merge and delete fields of expertise, if your organization has the feature
+- create their own API tokens, if your plan has API access
 
 <Note>
 There's no role that can only read. If someone shouldn't change anything, Minto
@@ -42,7 +44,7 @@ can't limit that today.
 | Task | Where |
 |---|---|
 | Invite, deactivate and reactivate colleagues, and change their roles | **Settings** > **Employees** |
-| Change the company details, time zone and logo, or delete the organization | **Settings** > **Company** |
+| Change the company details, time zone, logo and support access, or delete the organization | **Settings** > **Company** |
 | Change the plan and seats, and see invoices | **Settings** > **Billing** |
 | Change the defaults for share links | **Settings** > **Share links** |
 | Connect and manage the team mailbox | **Settings** > **Mailbox** |
@@ -50,8 +52,11 @@ can't limit that today.
 | Change how firms are recommended | **Settings** > **Firm call policy** |
 | Merge sending organizations or branches | **Organizations** |
 
-**Billing** and **Firm call policy** are hidden from other roles. The other pages
-open for everyone, but only a Firm Admin can save.
+- **Billing** and **Firm call policy** are hidden from other roles.
+- **Employees**, **Company** and **Share links** open for everyone, but only a Firm Admin can
+  save.
+- On **Mailbox** and **Email templates**, everyone manages their own. Only a Firm Admin sees
+  the options for the whole team.
 
 ## Features that depend on your organization
 
@@ -81,11 +86,12 @@ On a firm's workplace, you can mark someone as **Contact Person** or **Tutor**. 
 ## Troubleshooting
 
 **A colleague doesn't see a page that you see.**
-If it's **Billing** or **Firm call policy**, they aren't a Firm Admin. If you
-changed their role today, ask them to sign out and back in.
+If it's **Billing** or **Firm call
+policy**, they aren't a Firm Admin. If you changed their role today, ask them to sign
+out and back in, so that the menus change.
 
 **Nobody in your organization sees a feature.**
 Your organization doesn't have it. Check the table of features.
 
 **Saving fails although you can open the page.**
-The page is open to everyone, but only a Firm Admin can save.
+On **Employees**, **Company** and **Share links**, only a Firm Admin can save.

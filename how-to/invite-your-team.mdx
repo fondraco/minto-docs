@@ -1,6 +1,6 @@
 ---
 title: "Invite and manage your team"
-description: "Invite colleagues, change what they can do, and deactivate someone who leaves."
+description: "Invite colleagues, change what they can do, and deactivate someone who leaves"
 last_reviewed: 2026-12-29
 ---
 
@@ -50,8 +50,8 @@ Only Firm Admin adds more. See
 
 <Steps>
   <Step title="Open the roles">
-    On **Employees**, select the pencil (**Edit roles**) at the end of the person's
-    row.
+    On **Employees**, find the person. At the end of their row, select
+    **Edit roles** (the pencil).
   </Step>
   <Step title="Choose the roles">
     Select or clear the checkboxes, then select **Save changes**.
@@ -61,19 +61,20 @@ Only Firm Admin adds more. See
   </Step>
 </Steps>
 
-## When someone leaves
+## Deactivate someone who leaves
 
-On **Employees**, select the **Deactivate** icon at the end of the person's row, then
-confirm. Their
-mailbox is disconnected, their private emails are deleted from Minto, and their API
-tokens stop working. They can't be chosen for new work. Everything they did stays.
+On **Employees**, find the person. At the end of their row, select **Deactivate**, then
+confirm. Their mailbox is disconnected, their private emails are deleted from Minto, and
+their API tokens stop working. If they connected the team mailbox, it stops too, and
+another Firm Admin has to connect it again. They can't be chosen for new work.
+Everything they did stays.
 
-Their share links keep working. To bring someone back, select **Deactivated** above
-the list, then select **Reactivate**.
+Their share links keep working. To bring someone back, select the **Deactivated**
+tab, then select **Reactivate** on their row.
 
 <Warning>
-Deactivating doesn't reliably stop someone from signing in today. If they must lose
-access at once, contact Minto support.
+Deactivating doesn't stop someone from signing in today. If they must lose access,
+contact Minto support.
 </Warning>
 
 ## Result
@@ -82,27 +83,27 @@ Your colleague gets an email and appears under **Pending Invitations**. The
 invitation works for 14 days. When they accept, all Firm Admins are notified, and
 the person moves to the employees list. Firm Admins are shown there as **Admin**.
 
-<Frame caption="The Employees list, with each colleague's roles in the Permissions column.">
-  <img
-    src="/images/screens/settings-employees.png"
-    alt="The Minto employees settings page listing four colleagues with their email addresses and roles."
-  />
-</Frame>
-
 ## Troubleshooting
 
 **The invitation didn't arrive.**
 Ask your colleague to check their spam folder. You can't resend an invitation.
-Under **Pending Invitations**, select the trash icon (**Cancel invitation**), then
-invite them again.
+Under **Pending Invitations**, select **Cancel invitation** (the trash icon), then invite
+them again.
 
 **"Failed to send invitation."**
-There's already an invitation for this address, maybe an expired one. Cancel it
-under **Pending Invitations** first. The same message appears if you aren't a Firm
-Admin.
+There's already an invitation for this address, maybe an expired one. Cancel it under
+**Pending Invitations** first. The same message appears if the address isn't valid, or
+if you aren't a Firm Admin.
 
 **"Failed to update roles."**
 You can't remove your own Firm Admin role if you're the only one.
+
+**A colleague never accepts the invitation.**
+They may already belong to another organization in Minto. Minto sends the invitation
+anyway, but they can't accept it. Invite another email address of theirs.
+
+**A colleague is listed without a name.**
+They haven't entered it yet. Ask them to add it under **Settings** > **Account**.
 
 **A colleague shows None under Permissions.**
 They have no role, for example because they were invited during sign-up. They can do

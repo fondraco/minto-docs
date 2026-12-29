@@ -1,6 +1,6 @@
 ---
-title: "What you can change, and when"
-description: "Why some actions stop working once an internship is approved, and others don't work until it is."
+title: "Internship phases"
+description: "Why some actions stop working once an internship is approved, and others don't work until it is"
 last_reviewed: 2026-12-29
 ---
 
@@ -34,14 +34,17 @@ Setup and Active allow **different** things, not more and less.
 | Change the sending organization | — | ✓ | — |
 | Add companions | — | ✓ | — |
 | Record meal and transport tickets | — | ✓ | — |
-| Add events, language courses and safety passes | — | ✓ | — |
+| Add language courses and safety passes | — | ✓ | — |
 | Change arrival and departure details | ✓ | ✓ | ✓ |
 | Log calls | ✓ | ✓ | ✓ |
 | Export placements to Excel | ✓ | ✓ | ✓ |
 | Notes, watchers, responsible person, name, status, deleting | ✓ | ✓ | ✓ |
 
-You can choose the sending organization while you create an internship. After
-that, you can only change it once the internship is approved.
+The sending organization is an exception: you also choose it while you create an
+internship. After that, you can only change it once the internship is approved.
+
+Calls and share links don't follow the phases. On a closed internship, a call with **Yes,
+takes interns** still connects the firm, and approving a request still places the intern.
 
 <Warning>
 Nothing is greyed out to warn you. An action that isn't allowed looks available
@@ -55,7 +58,7 @@ Approving an internship:
 
 - needs both an arrival and a departure date
 - locks the first five rows of the table
-- opens the logistics and the programme
+- lets you add logistics, language courses and safety passes
 - uses one [seat](/reference/seats) for each intern
 
 To change something that's locked, set the status back to **To Be Rescheduled**,
@@ -65,15 +68,18 @@ make the change, and approve the internship again.
 
 Phases come from the status you set and from the dates:
 
-- An approved or prepared internship is **Closed** once its end date has passed,
-  if it has both a start and an end date.
-- A requested internship is **Closed** (shown as **Expired**) once its start or
-  end date has passed.
+- An approved or prepared internship is **Closed** once its departure date **and time** have
+  passed. With the time 00:00, that's already the start of the departure day.
+- A requested internship is **Closed** (shown as **Expired**) once its start or end has
+  passed, in the same way.
 - Preliminary dates count too, so an internship with only a rough window also
   closes when that window has passed.
 
-You can still change the arrival and departure dates of a closed internship. If
-you move them into the future, the internship opens again.
+You can still change the arrival and departure dates of a closed internship. If you move
+them into the future, the internship opens again. Change the departure first, because the
+arrival can't be after it.
+
+To keep an internship open on its last day, enter the real departure time.
 
 ## Troubleshooting
 
