@@ -64,18 +64,19 @@ Only Firm Admin adds more. See
 ## Deactivate someone who leaves
 
 On **Employees**, find the person. At the end of their row, select **Deactivate**, then
-confirm. Their mailbox is disconnected, their private emails are deleted from Minto, and
-their API tokens stop working. If they connected the team mailbox, it stops too, and
-another Firm Admin has to connect it again. They can't be chosen for new work.
-Everything they did stays.
+confirm. This has these effects at once:
 
-Their share links keep working. To bring someone back, select the **Deactivated**
-tab, then select **Reactivate** on their row.
+- They're signed out everywhere and can't sign in again.
+- Their API tokens stop working.
+- Their mailbox is disconnected, and their private emails are deleted from Minto. If they
+  connected the team mailbox, it stops too, and another Firm Admin has to connect it
+  again.
+- They can't be chosen for new work. Everything they did stays, and their share links keep
+  working.
 
-<Warning>
-Deactivating doesn't stop someone from signing in today. If they must lose access,
-contact Minto support.
-</Warning>
+To bring someone back, select the **Deactivated** tab, then select **Reactivate** on their
+row. They can then sign in again, but they have to connect their mailbox again. Their
+deleted emails don't come back on their own.
 
 ## Result
 
@@ -96,7 +97,13 @@ There's already an invitation for this address, maybe an expired one. Cancel it 
 if you aren't a Firm Admin.
 
 **"Failed to update roles."**
-You can't remove your own Firm Admin role if you're the only one.
+You can't remove your own Firm Admin role if no other Firm Admin can sign in. A
+deactivated Firm Admin doesn't count.
+
+**"Your account has been deactivated. Ask an administrator at your agency to reactivate
+it."**
+A colleague sees this when they sign in after being deactivated. A Firm Admin can
+reactivate them.
 
 **A colleague never accepts the invitation.**
 They may already belong to another organization in Minto. Minto sends the invitation
