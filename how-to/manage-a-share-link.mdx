@@ -17,15 +17,15 @@ looked at. That tells you whom to remind, and when to extend or stop a link.
 
 <Steps>
   <Step title="Open the link">
-    On the internship or on the firm's page, select **Share links**, then select
-    the link.
+    On the internship or on the firm's page, select **Share links**, then select the
+    link.
   </Step>
   <Step title="Look at the people">
-    Select **Recipients** to see page views, CV views and downloads for each
-    person.
+    Select **Recipients** to see views, downloads and link clicks for each person.
   </Step>
   <Step title="Look at the details">
-    Select **Activity** to see what happened and when.
+    Select **Activity** to see what happened and when. Page opens and CV views are
+    separate there.
   </Step>
 </Steps>
 
@@ -39,8 +39,8 @@ The status of the link tells you what to do:
 | Status | What it means | What to do |
 |---|---|---|
 | **Needs review** | The firm requested an intern. | [Answer the request](/how-to/answer-an-intern-request). |
-| **Overdue** | The link has ended, but a request is still waiting. | Answer the request. |
-| **Quiet** | Nobody opened the link for two days or more. | Send a reminder. |
+| **Overdue** | The link expired or was revoked, but a request is still waiting. | Answer the request. If the link was revoked, you can only reject it. |
+| **Quiet** | The link is two days old or more, and nobody has opened it yet. | Send a reminder. |
 | **Expiring** | The link ends within three days. | Extend it, or let it end. |
 | **Active** | The link works, and nothing is waiting. | Nothing. |
 | **Expired** | The link has ended. | Create a new one if you still need it. |
@@ -50,6 +50,8 @@ The status of the link tells you what to do:
 
 If your organization uses **Outlook mailbox sync**, Minto looks for the link in the
 synced emails and shows **Emailed** with the date next to each person.
+
+The mark disappears once the person has opened the link.
 
 **No sent email found** doesn't mean that nobody sent it. Minto can't see emails
 from a mailbox that isn't connected, or a link sent in a chat.
@@ -61,15 +63,16 @@ from a mailbox that isn't connected, or a link sent in a chat.
     Open the share link, then select **Edit**.
   </Step>
   <Step title="Make your changes">
-    Change **Expires**, the **Note** or the **Recipients**. A person you add gets
-    their own link. The link of a person you remove stops working.
+    Change **Expires**, the **Note** or the **Recipients**. A person you add gets their
+    own link. The link of a person you remove stops working: they see "Share link not
+    found".
   </Step>
   <Step title="Save">
     Select **Save changes**.
   </Step>
 </Steps>
 
-You can only edit a link while it's active, so extend it before it ends. The firm
+You can only edit a link until it expires or is revoked, so extend it in time. The firm
 isn't told about changes. If you add someone, send them their link.
 
 ## Stop a link
@@ -80,7 +83,8 @@ isn't told about changes. If you add someone, send them their link.
   the firm opened the link, nobody requested an intern, and Minto found no email
   with the link in it.
 
-Open the share link, select the button that's there, then confirm.
+Open the share link, select the button that's there, then confirm. An expired link that
+the firm has used has no button, because it has stopped already.
 
 <Warning>
 Answer waiting requests **before** you revoke a link. After that you can only
@@ -90,7 +94,8 @@ reject them.
 ## Set the defaults
 
 A **Firm Admin** can choose how long new links work, under **Settings** > **Share
-links** > **Default expiry (days)**. This doesn't change links that already exist.
+links**. Change **Default expiry (days)**, then select **Save**. This doesn't change
+links that already exist.
 
 ## Result
 
@@ -103,7 +108,7 @@ link has been revoked".
 The link has expired or was revoked. Create a new one.
 
 **"Failed to update share link."**
-The new date is probably after the start of the internship.
+The new date is probably after the internship's exact arrival date.
 
 **"This share link is already in use, so it can only be revoked."**
 The firm opened the link in the meantime. Select **Revoke** instead.
