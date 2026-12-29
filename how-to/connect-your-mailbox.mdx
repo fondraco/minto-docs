@@ -1,0 +1,111 @@
+---
+title: "Connect your Outlook mailbox"
+description: "Bring your Outlook emails into Minto so they appear on firms, interns and internships"
+last_reviewed: 2026-12-29
+---
+
+Connect your mailbox once, and the emails you exchange with host firms, sending
+organizations and interns appear on their pages in Minto. You no longer have to
+copy or forward anything, and your team works from the same history.
+
+## Before you begin
+
+- Any role can connect their own mailbox. Only a **Firm Admin** can connect the
+  team mailbox.
+- Your organization needs **Outlook mailbox sync**. Minto switches it on per
+  organization. If you don't see **Mailbox** under **Settings**, ask Minto support.
+- You need a Microsoft 365 **work or school** account. Personal Outlook.com
+  accounts and Gmail don't work.
+
+<Warning>
+Your colleagues can read your synced emails unless you switch this off. See
+[Who can see your emails](/reference/email-visibility) before you connect.
+</Warning>
+
+## Connect your own mailbox
+
+<Steps>
+  <Step title="Open the mailbox settings">
+    In the sidebar, select **Settings**, then select **Mailbox**.
+  </Step>
+  <Step title="Connect">
+    Under **Your mailbox**, select **Connect Microsoft 365**.
+  </Step>
+  <Step title="Sign in to Microsoft">
+    Sign in with your work account and allow Minto to read your mail. Microsoft
+    then sends you back to Minto.
+  </Step>
+  <Step title="Optional: Keep your emails private">
+    Under **Sync settings**, switch off **Share my mail with the team**.
+  </Step>
+  <Step title="Optional: Choose how far back to go">
+    Minto starts with the last 90 days. Under **Sync mail from**, choose between
+    the last 30 days and **Everything**.
+  </Step>
+</Steps>
+
+Minto reads your Inbox and Sent Items. It doesn't read other folders, and it never
+sends an email on its own.
+
+## Connect a team mailbox
+
+A team mailbox is one shared address for the whole organization, such as info@.
+Everyone in your organization can read its emails.
+
+<Steps>
+  <Step title="Enter the address">
+    Under **Team mailbox**, enter the shared address, then select **Connect**.
+  </Step>
+  <Step title="Sign in to Microsoft">
+    Sign in with your own account. It needs **Full Access** to the shared mailbox
+    in Exchange. You can also sign in as the shared mailbox itself.
+  </Step>
+</Steps>
+
+Emails sent from the shared address only appear if Microsoft 365 keeps a copy in
+the shared mailbox. Your Microsoft administrator can switch that on.
+
+## Block an address
+
+Use this for people whose emails should never be in Minto, such as your doctor or
+your bank.
+
+Under **Blocked addresses**, enter an address such as `name@example.com`, or a whole
+domain such as `*@example.com`. Then select **Block**. Emails from and to that
+address are removed from Minto and never synced again. Your Outlook doesn't change.
+
+## Disconnect
+
+Select **Disconnect**. The emails that are already in Minto stay there. To remove
+them too, select **Also delete the mail this mailbox synced** before you confirm.
+
+## Result
+
+The mailbox shows **Connected**, and a progress bar shows the first sync. After
+that, new emails arrive within a few minutes.
+
+You find them under **Emails** on host firms, employees, sending organizations,
+interns and internships. To write emails from Minto as well, see
+[Write and answer emails](/how-to/write-an-email).
+
+## Troubleshooting
+
+**"Microsoft sign-in was cancelled. If it asked for an administrator, your
+company's Microsoft administrator has to approve Minto first."**
+Ask the person who manages Microsoft 365 in your organization to approve Minto,
+then connect again.
+
+**"Signed in, but that account cannot read the team mailbox. It needs Full Access
+to it in Exchange, or sign in as the mailbox itself."**
+Ask your Microsoft administrator for Full Access to the shared mailbox.
+
+**"You signed in with a different Microsoft account, so nothing was changed."**
+To change to another mailbox, disconnect the current one first.
+
+**"Mailbox disconnected"**
+Microsoft no longer accepts the sign-in, for example after a password change.
+Select **Reconnect Microsoft 365**. Your synced emails are still there.
+
+**An email is missing.**
+It's in another folder than Inbox or Sent Items, it's older than the period you
+chose, or its address is blocked.
