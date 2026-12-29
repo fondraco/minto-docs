@@ -1,24 +1,23 @@
 ---
 title: "Log a recruitment call"
-description: "Record calls to host firms so the team can see who's been approached and what they said."
-last_reviewed: 2026-07-19
+description: "Record what a host firm said, how many interns it takes, and when to ring back."
+last_reviewed: 2026-12-29
 ---
 
-Recruitment calls are how you find host firms for an internship's interns. This
-is where placement actually begins — you call companies until one agrees to take
-students, and the call is where you record that agreement.
+Recruitment calls are how you find host firms for an internship's interns. You
+call firms until enough of them say yes, and you log each call so the whole team
+can see who was asked and what they said.
 
-Logging a call does more than keep notes. When you record how many places a firm
-agreed to, Minto connects that firm to the internship for you, ready for interns
-to be assigned to it.
+Logging a yes does more than keep notes. When you record how many interns a firm
+takes, Minto connects that firm to the internship, ready for you to place interns
+there.
 
 ## Before you begin
 
 - Any role can log calls.
-- The firm must already be in your **Firms** list — see
+- The firm must already be in your **Firms** list. See
   [Add a host firm](/how-to/add-a-host-firm).
-- Open the internship you're recruiting for. Every call is recorded against at
-  least one internship; you can't log one on its own.
+- Every call belongs to one internship, so the internship must exist too.
 
 ## Log a call
 
@@ -27,117 +26,105 @@ to be assigned to it.
     In the sidebar, select **Internships**, select the internship, then select
     **Calls**.
   </Step>
-  <Step title="Start a call">
-    Select **New Call**.
-  </Step>
   <Step title="Choose the firm">
-    **Recommended** lists firms that suit this internship and haven't been called
-    yet. **All firms** searches everything — by name, contact, workplace, field
-    of expertise or address.
-
-    Each firm shows its history and rating, so you can see whether it has hosted
-    for you before and when it was last contacted.
+    Select **New Call**, then select a firm. **Recommended** lists firms that
+    suit this internship and haven't been called for it yet. **All firms**
+    searches your whole list.
   </Step>
-  <Step title="Record what happened">
-    Choose an **Outcome**, and adjust **Date** and **Time** if you're logging a
-    call from earlier.
-
-    Optional: choose a **Contact Person**, and add a **Note**. The note is what
-    your colleagues will read before calling this firm again — "wants CVs first"
-    saves someone a wasted call.
+  <Step title="Optional: say who you spoke with">
+    Under **Who did you speak with?**, choose the person. If they aren't there,
+    select **+ Add a person** to save them at the firm.
   </Step>
-  <Step title="If they agreed, record how many places">
-    Under **Workplaces**, set how many students each site accepted.
-
-    This is the step that matters — a number above zero connects the firm to
-    the internship, so it becomes available when you assign interns.
-
-    On **Intern Approved** it isn't optional: **Save** stays disabled until at
-    least one workplace has a number, with *"At least one intern must be
-    assigned to a workplace for this outcome."*
+  <Step title="Record the answer">
+    Under **What did they say?**, select one of the answers. See
+    [What each answer means](#what-each-answer-means).
   </Step>
-  <Step title="Save it">
+  <Step title="Fill in what the answer asks for">
+    - After **Yes, takes interns**, enter a number under **How many interns?**
+      A firm with several workplaces has one row for each workplace.
+    - After an open answer, such as **Ring back**, you can choose a date and time
+      under **Ring back on**.
+  </Step>
+  <Step title="Optional: add a note">
+    In **Note**, write what a colleague should know before calling this firm
+    again, for example "wants to see CVs first".
+  </Step>
+  <Step title="Save the call">
     Select **Save**.
   </Step>
 </Steps>
 
-## Recording places
+If you're logging an earlier call, select **Change** next to **Called today** at
+the bottom of the form and set the date and time. The date can't be in the
+future.
 
-Places are entered **per workplace**, and only against the outcome **Intern
-Approved** — the only positive outcome. On any other the inputs are disabled,
-with *"Accepted students can only be set for positive outcomes."*
+<Frame caption="The call form. The fields under the answers change with the answer you select.">
+  <img
+    src="/images/screens/call-form.png"
+    alt="The Minto call form for a host firm, with the answers under What did they say and a Ring back on date."
+  />
+</Frame>
+
+## What each answer means
+
+| Answer | Use it when | What happens |
+|---|---|---|
+| **Yes, takes interns** | They agreed to take interns. | You enter how many. The firm is connected to the internship. |
+| **Has to think about it** | They need time to decide. | The firm becomes an open follow-up. |
+| **Ring back** | They asked you to call another time. | The firm becomes an open follow-up. |
+| **Nobody answered** | You couldn't reach anyone. | The firm becomes an open follow-up. |
+| **Emailed, no reply yet** | You wrote to them and are waiting. | The firm becomes an open follow-up. |
+| **Not this time** | They said no for this internship. | The firm is settled for this internship. |
+| **Don't contact again** | They asked you to stop. | The refusal is recorded, but the firm can still be suggested for other internships. |
 
 <Warning>
-A firm with no workplaces recorded has nowhere to enter a number, so a call can
-never connect it. If a firm has agreed to take interns, add a workplace first —
-see [Manage a host firm](/how-to/manage-a-host-firm).
+**Don't contact again** records one answer. To stop suggesting the firm for every
+internship, also turn on **Don't contact** on the firm's page. See
+[Manage a host firm](/how-to/manage-a-host-firm).
 </Warning>
 
-The constraint on outcomes is deliberate: "They Don't Know Yet" is encouraging,
-but nobody has committed, so there's nothing to connect a firm for yet. Log a
-second call when they decide.
+## Result
 
-## Outcomes
+Minto shows **Call saved**, and the call appears in the internship's list.
 
-The outcome drives the firm's rating, whether it comes back under Recommended,
-and whether you can record places.
+After an open answer, Minto can also offer to create a share link, so the firm
+can look at your interns while it decides. Select **Create share link**, or
+select **Done** to skip it. This needs a plan with share links.
 
-Logging **Don't Contact Us** records the refusal but doesn't stop the firm being
-suggested again. To do that, tick **Don't Contact** on the firm itself.
-
-| Outcome | Use it when | Can record places |
-|---|---|:---:|
-| **Intern Approved** | They've agreed to take students. | ✓ |
-| **They Don't Know Yet** | They need time to decide internally. | — |
-| **Call Later** | Right firm, wrong moment — they asked you to try again. | — |
-| **E-mail - Didn't Respond Yet** | You've written and are waiting. | — |
-| **Unavailable** | Couldn't reach anyone. | — |
-| **Intern Rejected** | They looked and said no. | — |
-| **Don't Contact Us** | They've asked to be left alone. | — |
-
-## Why a firm is recommended
-
-Recommendations match the internship's **field of expertise** against each firm's,
-and drop firms that have already been called for this internship.
-
-A firm with no fields of expertise recorded will never be recommended, however
-suitable it is. That's the main reason to fill them in when you add a firm — see
-[Add a host firm](/how-to/add-a-host-firm).
-
-A Firm Admin can tune how firms are ranked under **Settings** > **Firm call
-policy** — see [How firms get recommended](/reference/firm-recommendations).
+Open answers are collected in a box above the list. See
+[Follow up on calls](/how-to/follow-up-on-calls).
 
 ## See every call
 
-The **Calls** entry in the sidebar shows every call across all internships, with
-filters for firm, caller, internship, outcome and date range. It's the quickest
-way to answer "has anyone spoken to this company recently?"
+In the sidebar, select **Calls** to see the calls for all internships, with
+filters for firm, outcome, caller, internship and date range. It's the quickest
+way to check whether anyone has spoken to a firm recently. You can only read calls
+there: log and change them from the internship or from the firm's page.
 
-<Frame caption="The Calls list, showing outcomes across recent recruitment calls.">
+<Frame caption="The Calls list, with the answer each firm gave.">
   <img
     src="/images/screens/calls-list.png"
-    alt="The Minto calls list showing five recruitment calls with their firm, caller, outcome and note."
+    alt="The Minto calls list showing recent recruitment calls with their firm, caller, outcome, internship and note."
   />
 </Frame>
 
 ## Troubleshooting
 
 **"No recommended firms — they're all already called or no FOE matches."**
-Either you've worked through the suitable firms, or the firms you have don't
-have fields of expertise recorded. Switch to **All firms** to search directly.
+You've called every suitable firm, or your firms have no matching field of
+expertise ("FOE"). Select **All firms** to search directly. See
+[How firms get recommended](/reference/firm-recommendations).
 
-**The same firm keeps coming up.**
-Nobody logged the call. Recommendations only exclude firms with a call recorded
-against this internship — a call made and not logged is invisible.
+**A firm is missing from All firms.**
+**Hide already called** and **Hide do-not-contact** are on at first. Turn them
+off to see those firms. Deactivated firms are never listed.
 
-**"Accepted students can only be set for positive outcomes."**
-The number of places is only editable on **Intern Approved**. Change the outcome
-if they really did commit.
+**"Enter how many interns the firm takes."**
+A yes needs a number. If they haven't decided how many, select **Has to think
+about it** and log a new call when they know.
 
-**A firm agreed but doesn't appear when assigning interns.**
-Either the call recorded no places, or the firm has no workplaces so there was
-nowhere to enter them. Add a workplace to the firm, then edit the call.
+**"That's 4, but only 3 are planned for this internship."**
+This is only a warning. You can still save.
 
-**"At least one target (internship) is required."**
-The call isn't attached to an internship. Start from the internship's **Calls**
-section rather than the sidebar, so the target is set for you.
+**The same firm keeps coming up under Recommended.**
+Nobody logged the call. Only a logged call for this internship removes the firm.

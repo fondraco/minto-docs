@@ -1,100 +1,93 @@
 ---
 title: "Set up internship logistics"
-description: "Assign companions, buddies and the sending organization that support a group while they're with you."
-last_reviewed: 2026-07-19
+description: "Set the sending organization, add companions, and record meal and transport tickets."
+last_reviewed: 2026-12-29
 ---
 
-The Logistics module covers the people around an internship rather than the
-placement itself — who travels with the group, who looks after them locally, and
-which partner organization sent them.
+The **Logistics** section covers what surrounds an internship: which sending
+organization the group comes from, who travels with it, and how many tickets it
+needs.
 
 ## Before you begin
 
 - Any role can edit logistics.
-- **The internship has to be approved.** Buddies, companions and services can't
-  be added while it's still Requested — see
-  [What you can change, and when](/reference/internship-phases). This is the
-  opposite of most other setup work, which stops being possible once approved.
+- **The internship must be Approved, Prepared or Running.** While it's still
+  Requested, Minto refuses to save changes here. See
+  [What you can change, and when](/reference/internship-phases).
 
 ## What's in Logistics
 
 | Item | What it is |
 |---|---|
-| **Sending organization** | The school or agency that sent this group. |
+| **Sending Organization** | The school or agency that sent this group. |
 | **Companions** | People from the *sending organization* who travel with the group. |
 | **Buddies** | People from *your* team who support the group locally. |
-| **Services** | Transport tickets and meal tickets for the group. Select either to manage them. |
+| **Services** | Transport tickets and meal tickets. |
 
-The companion/buddy distinction is the one people get wrong. A companion belongs
-to the partner organization; a buddy is one of your own colleagues.
-
-<Frame caption="The Logistics module. The sending organization is set; companions and buddies are not yet assigned.">
+<Frame caption="The Logistics section, with the sending organization, companions, buddies and services.">
   <img
     src="/images/screens/internship-logistics.png"
-    alt="The Logistics section of an internship showing the sending organization with its companions, buddies, and services."
+    alt="The Logistics section of a Minto internship showing the sending organization with its companions, buddies and services."
   />
 </Frame>
 
-## Assign a buddy
-
-Buddies are your colleagues, so they come from your employees list.
+## Change the sending organization
 
 <Steps>
   <Step title="Open the internship's logistics">
     In the sidebar, select **Internships**, select the internship, then select
     **Logistics**.
   </Step>
-  <Step title="Add the buddy">
-    Under **Buddies**, select **Add Buddy**, choose the colleague, then select
-    **Add**.
+  <Step title="Choose the organization">
+    In the **Sending Organization** card, select **Organization**. Choose the
+    organization, then choose its branch. Minto saves it.
   </Step>
 </Steps>
 
-Anyone in your organization can be a buddy, whatever their role.
+To remove it, select **Clear** in the same panel. Companions you already added
+stay on the internship, so check them after a change.
 
-## Assign a companion
-
-Companions belong to the sending organization, so they have to exist there
-first.
+## Add a companion
 
 <Steps>
-  <Step title="Open the internship's logistics">
-    Select **Logistics** on the internship.
+  <Step title="Open the list">
+    In the **Sending Organization** card, select **Add Companion**.
   </Step>
-  <Step title="Add the companion">
-    Under **Companions**, select **Add Companion**, then select the person.
-    There's no confirm step — selecting them adds them straight away.
-  </Step>
-  <Step title="If nobody is listed, create them">
-    Select **Create new companion**, enter at least a last name, then select
-    **Create & Add**.
+  <Step title="Choose the person">
+    Select the person. Minto saves it at once. Select them again to remove them.
   </Step>
 </Steps>
 
-## Change the sending organization
+If they aren't in the list, select **Create new companion**, enter at least a last
+name, then select **Create & Add**. The list only shows contacts that you added,
+not people the organization registered itself.
 
-Under **Sending Organization**, select the organization row to change which
-partner this internship belongs to. This also changes which companions are
-available, since they come from that organization.
+## Record tickets
 
-Companions sit inside the Sending Organization card rather than beside it, which
-is why they move when you change it.
+<Steps>
+  <Step title="Open the ticket type">
+    In the **Services** card, select **Transport Tickets** or **Meal Tickets**.
+  </Step>
+  <Step title="Enter the numbers">
+    Enter the **Count** and the **Cost per Each**, then select **Save**.
+  </Step>
+</Steps>
+
+## Result
+
+Each card shows what you saved. For tickets, Minto also shows the total cost.
 
 ## Troubleshooting
 
-**"No employees found."**
-The sending organization has nobody recorded yet. Create the companion here, or
-ask the partner to add their staff on their side if they use Minto.
+**"This action is not allowed while the internship is still in setup. Approve it
+first. (allowed phases: active)"**
+Approve the internship first. See
+[Get an internship ready](/how-to/get-an-internship-ready).
 
 **"No sending organization connected. Connect a sending organization first to
 manage companions."**
 Companions come from the sending organization, so set one first.
 
-**A colleague isn't in the Add Buddy list.**
-They've been deactivated, or they haven't accepted their invitation yet — people
-only become employees once they sign in. See
-[Invite your team](/how-to/invite-your-team).
-
-**"Failed to add buddy" or "Failed to update companion".**
-The internship is still Requested. Nothing is greyed out to warn you — the
-dialog opens normally and the save is refused. Approve the internship first.
+**"Failed to add buddy"**
+This is a known problem. Adding a buddy currently fails on every internship, also
+on approved ones. Use the internship's **Notes** to record who supports the group.

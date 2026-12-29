@@ -1,79 +1,85 @@
 ---
 title: "What you can change, and when"
 description: "Why some actions stop working once an internship is approved, and others don't work until it is."
-last_reviewed: 2026-07-19
+last_reviewed: 2026-12-29
 ---
 
-An internship's status doesn't just describe it — it decides what you're allowed
-to change. If an action worked yesterday and refuses today, or a button does
-nothing on one internship and works on another, this is almost always why.
+An internship's status doesn't only describe it. It also decides what you can
+change. If an action worked yesterday and is refused today, this is usually why.
 
 Minto groups the statuses into four phases.
 
 | Phase | Statuses | What it means |
 |---|---|---|
-| **Setup** | Requested, To be rescheduled | Nothing is agreed yet, so the structure is still open. |
-| **Active** | Approved, Prepared, Running | Agreed and being delivered. The shape is fixed; the details are not. |
-| **Closed** | Finished, Expired | A historical record. Frozen. |
-| **Rejected** | Rejected | Not going ahead. Frozen. |
+| **Setup** | Requested, To Be Rescheduled | Nothing is agreed yet, so the structure is open. |
+| **Active** | Approved, Prepared, Running | Agreed and being delivered. |
+| **Closed** | Finished, Expired | A record of the past. |
+| **Rejected** | Rejected | Not going ahead. |
 
 ## What each phase allows
 
-The important part is that Setup and Active allow **different** things, not
-more and less.
+Setup and Active allow **different** things, not more and less.
 
-| Action | Setup | Active | Closed / Rejected |
+| Action | Setup | Active | Closed or Rejected |
 |---|:---:|:---:|:---:|
-| Turn modules on or off | ✓ | — | — |
+| Switch modules on or off | ✓ | — | — |
 | Change the planned number of interns | ✓ | — | — |
-| Connect or remove a host firm | ✓ | — | — |
-| Remove an intern, change an assignment | ✓ | — | — |
 | Change the internship's fields of expertise | ✓ | — | — |
-| Add an intern | ✓ | up to the planned count, once approved | — |
-| Set the sending organization | — | ✓ | — |
-| Add buddies and companions | — | ✓ | — |
-| Manage meal and transport tickets | — | ✓ | — |
-| Language courses and safety passes | — | ✓ | — |
-| Arrival and departure dates | ✓ | ✓ | ✓ |
-| Notes, watchers, renaming, status, deleting | ✓ | ✓ | ✓ |
+| Remove an intern | ✓ | — | — |
+| Disconnect a host firm | ✓ | — | — |
+| Add interns | ✓ | ✓ | — |
+| Connect a host firm | ✓ | ✓ | — |
+| Place, move or unassign interns | ✓ | ✓ | — |
+| Set placement dates and tutors | ✓ | ✓ | — |
+| Change the sending organization | — | ✓ | — |
+| Add companions | — | ✓ | — |
+| Record meal and transport tickets | — | ✓ | — |
+| Add events, language courses and safety passes | — | ✓ | — |
+| Change arrival and departure details | ✓ | ✓ | ✓ |
+| Log calls | ✓ | ✓ | ✓ |
+| Export placements to Excel | ✓ | ✓ | ✓ |
+| Notes, watchers, responsible person, name, status, deleting | ✓ | ✓ | ✓ |
+
+You can choose the sending organization while you create an internship. After
+that, you can only change it once the internship is approved.
 
 <Warning>
-Two consequences catch people out:
-
-- **You can't add a buddy or companion until the internship is approved.** While
-  it's still Requested, those actions fail.
-- **You can't connect a firm, assign interns, or change the planned count once
-  it is approved.** Approving fixes the shape of the internship.
-
-So approve when the placement is genuinely agreed — not early to unblock
-something, and not late.
-
-Nothing in the app is greyed out to tell you this. An action that isn't allowed
-in the current phase looks available right up until you save, and then explains
-itself — "This action is not allowed once the internship is approved."
+Nothing is greyed out to warn you. An action that isn't allowed looks available
+until you save. Then Minto says, for example, "This action is not allowed once the
+internship is approved. (allowed phases: setup)".
 </Warning>
 
-## Expired internships are mostly frozen
+## What approving changes
 
-An internship still **Requested** whose dates have passed becomes **Expired**,
-and Expired counts as Closed. Its roster, firms and modules are frozen.
+Approving an internship:
 
-Arrival and departure dates are the exception — those stay editable in every
-phase, so you can correct the travel dates without changing anything else. To
-reopen the rest, set the status back to **To Be Rescheduled**, which returns the
-internship to Setup.
+- needs both an arrival and a departure date
+- locks the first five rows of the table
+- opens the logistics and the programme
+- uses one [seat](/reference/seats) for each intern
+
+To change something that's locked, set the status back to **To Be Rescheduled**,
+make the change, and approve the internship again.
 
 ## Where the boundaries come from
 
-Phases are worked out from the stored status plus the dates, the same way the
-[calculated statuses](/reference/internship-statuses) are:
+Phases come from the status you set and from the dates:
 
-- An approved or prepared internship with **both** dates set, whose end date has
-  passed, is **Closed**. With only one date it stays Active.
-- A requested internship whose start or end date has passed is **Closed**
-  (shown as Expired).
-- Everything else approved or prepared is **Active**.
-- Requested and To-be-rescheduled are **Setup**.
+- An approved or prepared internship is **Closed** once its end date has passed,
+  if it has both a start and an end date.
+- A requested internship is **Closed** (shown as **Expired**) once its start or
+  end date has passed.
+- Preliminary dates count too, so an internship with only a rough window also
+  closes when that window has passed.
 
-Preliminary dates count for this, so an internship with only a rough window
-still freezes once that window has passed.
+You can still change the arrival and departure dates of a closed internship. If
+you move them into the future, the internship opens again.
+
+## Troubleshooting
+
+**"This internship is closed and can no longer be edited."**
+The internship is Finished or Expired. Correct the dates if they're wrong, or set
+the status to **To Be Rescheduled**.
+
+**"This internship was rejected and can no longer be edited."**
+Set the status to **Requested** or **To Be Rescheduled** first.

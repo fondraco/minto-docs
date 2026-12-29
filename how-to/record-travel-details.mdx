@@ -1,92 +1,121 @@
 ---
 title: "Record arrival and departure"
-description: "Set travel dates, stations and connection numbers so everyone knows when the group lands."
-last_reviewed: 2026-07-19
+description: "Set travel dates, find the flight number, and record who meets the group."
+last_reviewed: 2026-12-29
 ---
 
-The Travel section holds when the group arrives and leaves, where they land, and
-who meets them. Arrival and departure are separate modules within it. It's what turns an internship with a rough window into one people
-can plan around.
+The **Travel** section holds when the group arrives and leaves, where they land,
+and who meets them. Record travel as soon as it's booked: an internship can't be
+approved without both dates, and other screens read from them.
 
-Arrival and departure are recorded separately, so a group arriving on a booked
-flight and leaving on dates still to be confirmed is a perfectly normal state.
+Arrival and departure are separate. A group with a booked flight in and an open
+date out is normal.
 
 ## Before you begin
 
-- Any role can edit travel details.
-- **Arrival** and **Departure** are separate modules, and both are usually on
-  by default. If one is missing from the Travel section, turn it on from
-  **Unused Modules** — possible only while the internship is in **Setup**.
+- Any role can edit travel details, whatever the internship's status.
+- If **Travel** is missing from the internship, its modules are switched off.
+  Select **Unused Modules** in the left menu and switch on **Arrival** or
+  **Departure**. This is only possible while the internship is **Requested** or
+  **To Be Rescheduled**.
 
 ## Record the arrival
 
 <Steps>
-  <Step title="Open the internship's travel details">
+  <Step title="Open the travel details">
     In the sidebar, select **Internships**, select the internship, then select
     **Travel**.
   </Step>
-  <Step title="Set the date">
-    Under **Arrival**, select **Date**, then choose the date and time and select
+  <Step title="Set the date and time">
+    Under **Arrival**, select **Date**. Choose the date and time, then select
     **Save**.
   </Step>
-  <Step title="Set where they land">
-    Select **Station** and choose the airport, station or terminal.
+  <Step title="Set where they arrive">
+    Select **Station**, choose the airport or station, then select **Save**.
   </Step>
-  <Step title="Optional: add the connection number">
-    Select **Flight number** — or **Train number** or **Bus number**, depending
-    on the station you picked — and enter it. It's what anyone meeting the group
-    will actually look up.
+  <Step title="Optional: Add the connection number">
+    Select **Flight number**, **Train number** or **Bus number**. The name follows
+    the station you chose. Enter the number, then select **Save**.
   </Step>
-  <Step title="Optional: arrange a greeter">
-    Select **Greeter** if someone from your team is meeting the group, and
-    **Transport** if you're arranging a pickup.
+  <Step title="Optional: Say who meets them">
+    Select **Greeter**, choose **They need a greeter**, choose a colleague, then
+    select **Save**.
+  </Step>
+  <Step title="Optional: Arrange transport">
+    Select **Transport**, choose **They need a transport**, enter the **Pickup
+    Time** and the **Transport Provider**, then select **Save**. The provider is
+    one of your firms.
   </Step>
 </Steps>
 
-Repeat for **Departure**. The fields are the same.
+Do the same under **Departure**.
 
-<Frame caption="The Travel module, with arrival and departure recorded separately.">
+## Find the flight number
+
+If you know when the group lands but not the flight number, Minto can look it up.
+This works only for **Prague airport**, and only for dates in the future.
+
+<Steps>
+  <Step title="Set the date, time and airport first">
+    Minto lists flights around the time you entered, so the time can't stay at
+    00:00.
+  </Step>
+  <Step title="Search">
+    Select **Flight number**, then select **Find flight**.
+  </Step>
+  <Step title="Choose the flight">
+    Filter by city, airline or number, then select the flight.
+  </Step>
+  <Step title="Save">
+    Select **Save**. Choosing the flight only fills in the number.
+  </Step>
+</Steps>
+
+## Follow the flight
+
+Once an airport and a flight number are saved, **Live Flight Status** can appear
+under the card, with the terminal, gate and any delay. It isn't available for
+every flight.
+
+Shortly before the flight, the **Dates** column of the internships list also shows
+when the group arrives or departs.
+
+<Frame caption="The Travel section, with arrival and departure recorded separately.">
   <img
     src="/images/screens/internship-travel.png"
-    alt="The Travel section of an internship showing arrival and departure with date, station, connection number, greeter and status."
+    alt="The Travel section of a Minto internship with date, station, connection number, greeter and transport for arrival and departure."
   />
 </Frame>
 
-## How travel dates affect the rest of Minto
+## Result
 
-Setting an arrival date does more than fill in a field.
-
-- **The internship's dates become firm.** Until then the internships list shows
-  the preliminary window with a `~` in front of it. Once arrival and departure
-  are set, those exact dates are used instead.
-- **The status can change on its own.** An approved internship whose arrival
-  date has passed shows as **Running**. It shows as **Finished** once the
-  departure date has passed — but only if both dates are set. See
-  [Internship statuses](/reference/internship-statuses).
-
-That's the reason to record travel as soon as it's booked rather than at the end
-— several other screens read from it.
-
-## Turning the module off
-
-If an internship doesn't need travel tracked, open the **⋮** menu on the arrival
-or departure card and select **Disable Arrival** or **Disable Departure**.
-
-Two caveats. Modules can only be changed while the internship is in **Setup** —
-once approved they're fixed.
-
-And disabling doesn't take the leg out of the progress calculation: arrival and
-departure always occupy a slot. It only shrinks what counts as complete down to
-the date alone. So a disabled leg with a date jumps to 100%, and one without a
-date sits at 0% and still drags the total down. Don't disable them to tidy up a
-percentage — it moves in whichever direction the dates happen to fall.
+- The internships list shows the exact date instead of a preliminary one with
+  `~`. Each end changes on its own.
+- With both dates set, you can approve the internship. See
+  [Get an internship ready](/how-to/get-an-internship-ready).
+- An approved internship changes to **Running** on the arrival date and to
+  **Finished** after the departure date.
 
 ## Troubleshooting
 
-**The station you need isn't listed.**
-Stations are shared across all of Minto rather than being yours alone. Add the
-one you need and it'll be available from then on.
+**The station isn't listed.**
+Type its name, then select **Create new station**. Choose its type and select
+**Save**. All organizations in Minto share the list of stations.
 
-**One date has a `~` and the other doesn't.**
-That's normal — the two ends are independent. Each shows its preliminary value,
-in amber, until that end has a real date.
+**"Flight search works only for Prague airport so far. You can still type the
+number."**
+Enter the flight number yourself.
+
+**"No flights found around this time."**
+Check the date and time. The list covers one hour before to about two hours after
+the time you entered.
+
+**"The flight service is busy or its limit is used up. Try again in a minute."**
+Wait a minute, or enter the number yourself.
+
+**"2 placements need a new date"**
+Some interns would start before the new arrival or end after the new departure.
+Enter a new date for them in the same window. Minto saves everything together.
+
+**The Status row always says To Do.**
+You can't change it in the app today. You can ignore it.

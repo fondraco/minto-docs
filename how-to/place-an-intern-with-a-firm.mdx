@@ -1,112 +1,120 @@
 ---
 title: "Place an intern with a host firm"
-description: "Secure places by calling firms, then assign each intern to one."
-last_reviewed: 2026-07-19
+description: "Assign interns to the host firms that agreed to take them, and move or remove a placement."
+last_reviewed: 2026-12-29
 ---
 
-Placing an intern is the core of the job: deciding which company each student
-actually works at. In practice you don't decide it — the host firm does, when
-you call and ask.
-
-So placement normally starts on the phone, not in Minto. You call firms until
-one agrees to take students, record what they said, and Minto connects them to
-the internship for you. Assigning the interns is the last step, not the first.
-
-## The usual path
-
-<Steps>
-  <Step title="Call firms until someone says yes">
-    Log each call as you go — see
-    [Log a recruitment call](/how-to/log-a-recruitment-call). When a firm agrees,
-    record the outcome **Intern approved** and how many places they'll take.
-
-    Recording places is what matters here: it connects the firm to the
-    internship automatically. You don't need to add it by hand afterwards.
-  </Step>
-  <Step title="Assign the interns">
-    On the internship, select **Interns & Firms**, then **Assigning**.
-  </Step>
-  <Step title="Choose an intern">
-    Select an intern under **Interns to assign**.
-  </Step>
-  <Step title="Choose where they'll work">
-    Select the firm you want them at. If the firm has workplaces set up, select
-    the specific workplace; otherwise select **Without workplace**.
-
-    The intern moves under that firm immediately.
-  </Step>
-  <Step title="Repeat and close">
-    Assign the remaining interns, then close the panel. There's no separate save
-    — each assignment applies as you make it.
-  </Step>
-</Steps>
+Placing an intern is the core of the job: deciding which host firm each intern
+works at. In practice the firm decides, when you call and ask. So placement
+starts on the phone, and assigning the interns is the last step.
 
 ## Before you begin
 
-- Any role can log calls and assign interns.
-- **The internship must still be in Setup** — that is, Requested or To Be
-  Rescheduled. Connecting firms and assigning interns both stop working once
-  it's approved, so do the placement before you approve. See
-  [What you can change, and when](/reference/internship-phases).
-- The interns must already be on the internship's roster.
-- The firm must exist in your **Firms** list before you can call it, and needs
-  at least one workplace for a call to record places against — see
-  [Manage a host firm](/how-to/manage-a-host-firm).
+- Any role can place interns.
+- The interns must already be on the internship. See
+  [Add interns to an internship](/how-to/add-interns-to-an-internship).
+- A host firm must be connected to the internship. This happens by itself when you
+  log a call with the answer **Yes, takes interns**. See
+  [Log a recruitment call](/how-to/log-a-recruitment-call).
+- The internship must not be Finished, Expired or Rejected. You can place interns
+  both before and after it's approved.
 
-## Connecting a firm without a call
+## Assign the interns
 
-**Connect Firm**, on the **Interns & Firms** section, attaches a firm to the
-internship directly. It's the shortcut, not the normal route.
+<Steps>
+  <Step title="Open the assigning panel">
+    In the sidebar, select **Internships**, select the internship, then select
+    **Interns & Firms**. Select **Assigning**.
+  </Step>
+  <Step title="Choose an intern">
+    Select an intern under **Interns to assign**. Firms that share a field of
+    expertise with the intern are marked in green.
+  </Step>
+  <Step title="Choose where they'll work">
+    Under the firm, select a workplace, or select **Without workplace**. Minto
+    saves it at once.
+  </Step>
+  <Step title="Repeat, then close">
+    Assign the other interns, then select **Close**.
+  </Step>
+</Steps>
 
-Use it when the arrangement already exists and there's no call to log — a firm
-you place with every year, or a placement agreed by email months ago. Anything
-you connect this way has no call history behind it, so a colleague looking at
-the firm later won't see why it's there.
-
-If you're actively recruiting, log the call instead. You get the connection *and*
-the record of who agreed to what.
+Each firm shows how many of its agreed places are filled, for example "2 of 3
+approved places filled". This is only information: you can assign more interns
+than the firm agreed to.
 
 ## Result
 
-Every assigned intern shows **Assigned** and their firm on the **Interns** tab,
-and the internships list counts them under **Assigned**.
+On the **Interns** list, the **Firm** column shows where each intern works.
+Interns without a place show **Unassigned**.
 
-<Frame caption="Each intern shows their status and the host firm they're placed at.">
+On the internships list, `1/3` under **Assigned** means that one of three planned
+interns has a place.
+
+<Frame caption="The Interns list. The Firm column shows where each intern works.">
   <img
     src="/images/screens/internship-interns-and-firms.png"
-    alt="The Interns and Firms section listing three interns, each marked Assigned with their host firm."
+    alt="The Interns and Firms section of a Minto internship, listing each intern with their host firm, dates and attachments."
   />
 </Frame>
 
-An internship reading `1/3` under **Assigned** has three interns on the roster
-and one of them placed.
-
 ## Move or remove a placement
 
-In **Assigning**, select the **✕** next to an intern under a firm to unassign
-them. They return to **Interns to assign**, and you can place them elsewhere.
+- **To move an intern**, open **Assigning**, select the placed intern, then select
+  the new workplace. Their dates stay. Their tutor is cleared, because a tutor
+  belongs to one firm.
+- **To remove a placement**, open **Assigning** and select the ✕ next to the
+  intern. They go back to **Interns to assign**. Their dates and tutor are
+  cleared too. If you did it by mistake, select **Undo** in the message.
 
-Unassigning doesn't remove them from the internship — they stay on the roster,
-and it doesn't undo the call that secured the place.
+## Connect a firm without a call
+
+Use this when the agreement already exists, for example with a firm you work with
+every year.
+
+<Steps>
+  <Step title="Open the menu">
+    On **Interns & Firms**, select the **More actions** (**…**) menu, then select
+    **Connect Firm**.
+  </Step>
+  <Step title="Choose the firm">
+    Search for the firm and select it.
+  </Step>
+</Steps>
+
+A firm connected this way has no call behind it, so colleagues can't see who
+agreed to what. If you're still looking for places, log the call instead.
+
+## Disconnect a firm
+
+On **Interns & Firms**, select **Firms**, then select **Disconnect firm** on the
+row. This also removes the placements of the interns at that firm. It only works
+while the internship is **Requested** or **To Be Rescheduled**.
+
+## Next
+
+<Columns cols={2}>
+  <Card title="Set placement dates and tutors" icon="calendar-range" href="/how-to/set-placement-dates-and-tutors">
+    Record who looks after each intern and when they start.
+  </Card>
+  <Card title="Export placements to Excel" icon="file-spreadsheet" href="/how-to/export-placements">
+    Send the sending organization a table of who works where.
+  </Card>
+</Columns>
 
 ## Troubleshooting
 
-**"No firms connected. Connect a firm first."**
-No firm has agreed to take anyone yet. Log a call with **Intern approved** and a
-number of places, or use **Connect Firm** if the arrangement was made elsewhere.
+**"No firms connected"**
+No firm has agreed yet. Select **Record a call** to log one, or **Connect firm**
+if the agreement was made elsewhere.
 
-**You logged an approved call but the firm isn't connected.**
-Either no places were recorded, or the firm has no workplaces so there was
-nowhere to record them. Add a workplace to the firm, then edit the call.
+**"This internship is closed and can no longer be edited."**
+The internship has finished or expired. See
+[What you can change, and when](/reference/internship-phases).
 
-**Assigning does nothing, or fails with an error.**
-The internship is already approved. Assignments and firm connections are only
-editable in Setup — set the status back to **To Be Rescheduled** to make
-changes.
+**An intern isn't under Interns to assign.**
+They already have a place. Look for them under one of the firms.
 
-**The firm you want isn't in the list when logging a call.**
-It doesn't exist in your organization yet. Add it first — see
-[Add a host firm](/how-to/add-a-host-firm).
-
-**An intern isn't in "Interns to assign".**
-They're already placed. Look for them under one of the firms.
+**A host firm requested an intern through a share link.**
+Approve the request instead of assigning the intern by hand. See
+[Answer a host firm's request](/how-to/answer-an-intern-request).
