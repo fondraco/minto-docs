@@ -1,38 +1,36 @@
 ---
-title: "Invite your team"
-description: "Send colleagues an invitation and choose what they can do in Minto."
-last_reviewed: 2026-07-19
+title: "Invite and manage your team"
+description: "Invite colleagues, change what they can do, and deactivate someone who leaves."
+last_reviewed: 2026-12-29
 ---
 
-Invite colleagues so they can run internships alongside you. The role you choose
-when inviting decides what they can see and change, so it's worth reading the
-descriptions rather than defaulting everyone to Firm Admin.
+Invite your colleagues so you can work on internships together. Colleagues don't
+cost extra: seats are only for interns.
 
 ## Before you begin
 
-- You need the **Firm Admin** role. Coordinators and Operations staff can't
-  invite people.
-- Have the colleague's work email address to hand. The invitation goes to that
-  address, and they'll use it to sign in.
+- You need the **Firm Admin** role. Everyone can open the list of employees, but
+  only a Firm Admin can change it.
+- You need your colleague's work email address. They have to sign up with exactly
+  this address.
+- Your colleague must not belong to another organization in Minto. One account can
+  only be in one organization.
 
-## Send the invitation
+## Send an invitation
 
 <Steps>
   <Step title="Open your employees">
-    In the sidebar, select **Settings**, then select **Employees**.
-  </Step>
-  <Step title="Start an invitation">
-    Select **Invite**.
+    In the sidebar, select **Settings**, then select **Employees**. Select
+    **Invite**.
   </Step>
   <Step title="Enter the email address">
     In **Email**, enter your colleague's work email address.
   </Step>
   <Step title="Choose what they can do">
-    Under **Permissions**, select one or more roles. They're checkboxes, not a
-    single choice — someone can be a Coordinator *and* handle Operations.
+    Under **Permissions**, select one or more roles.
   </Step>
   <Step title="Send it">
-    Select **Send Invitation**.
+    Select **Send invitation**.
   </Step>
 </Steps>
 
@@ -40,23 +38,51 @@ descriptions rather than defaulting everyone to Firm Admin.
 
 | Role | What it's for |
 |---|---|
-| **Firm Admin** | Full administrative access to manage the firm, employees and settings. Give this to as few people as the job allows. |
-| **Coordinator** | Coordinates internship logistics and can be assigned placements. The right default for most staff. |
-| **Operations** | Accompanies interns at events, arrivals and departures (incl. airport pickup). |
+| **Firm Admin** | Can also change settings, billing, employees and shared templates. Give it to few people. |
+| **Coordinator** | Coordinates internships. The right choice for most colleagues. |
+| **Operations** | Goes with interns to events, arrivals and departures. |
 
-Only Firm Admins can invite other people, change billing, or edit company
-settings.
+All roles can do the daily work: internships, interns, firms, calls and share links.
+Only Firm Admin adds more. See
+[Roles and permissions](/reference/roles-and-permissions).
 
-Roles aren't exclusive — someone can hold several. Whoever signs your
-organization up gets Firm Admin.
+## Change someone's role
+
+<Steps>
+  <Step title="Open the roles">
+    On **Employees**, select the pencil (**Edit roles**) at the end of the person's
+    row.
+  </Step>
+  <Step title="Choose the roles">
+    Select or clear the checkboxes, then select **Save changes**.
+  </Step>
+  <Step title="Ask them to sign in again">
+    They see the change after they sign out and back in.
+  </Step>
+</Steps>
+
+## When someone leaves
+
+On **Employees**, select the **Deactivate** icon at the end of the person's row, then
+confirm. Their
+mailbox is disconnected, their private emails are deleted from Minto, and their API
+tokens stop working. They can't be chosen for new work. Everything they did stays.
+
+Their share links keep working. To bring someone back, select **Deactivated** above
+the list, then select **Reactivate**.
+
+<Warning>
+Deactivating doesn't reliably stop someone from signing in today. If they must lose
+access at once, contact Minto support.
+</Warning>
 
 ## Result
 
-Your colleague receives an invitation email and appears under **Pending
-Invitations**, with the code, when it was sent and when it expires. They move
-into the **Employees** list once they accept and sign in.
+Your colleague gets an email and appears under **Pending Invitations**. The
+invitation works for 14 days. When they accept, all Firm Admins are notified, and
+the person moves to the employees list. Firm Admins are shown there as **Admin**.
 
-<Frame caption="The Employees list showing each colleague's role.">
+<Frame caption="The Employees list, with each colleague's roles in the Permissions column.">
   <img
     src="/images/screens/settings-employees.png"
     alt="The Minto employees settings page listing four colleagues with their email addresses and roles."
@@ -65,14 +91,19 @@ into the **Employees** list once they accept and sign in.
 
 ## Troubleshooting
 
-**The invitation never arrived.**
-Ask your colleague to check their spam folder. There's no resend — select
-**Cancel invitation** under Pending Invitations, then invite them again.
+**The invitation didn't arrive.**
+Ask your colleague to check their spam folder. You can't resend an invitation.
+Under **Pending Invitations**, select the trash icon (**Cancel invitation**), then
+invite them again.
 
-**"A person with this email is already invited."**
-An invitation to that address is still outstanding. Cancel it before sending
-another, even if you only want to change their roles.
+**"Failed to send invitation."**
+There's already an invitation for this address, maybe an expired one. Cancel it
+under **Pending Invitations** first. The same message appears if you aren't a Firm
+Admin.
 
-**A colleague needs different access.**
-Change their roles from the **Employees** list rather than re-inviting them.
-Re-inviting won't create a second account and won't change their access.
+**"Failed to update roles."**
+You can't remove your own Firm Admin role if you're the only one.
+
+**A colleague shows None under Permissions.**
+They have no role, for example because they were invited during sign-up. They can do
+the daily work. Select **Edit roles** to give them one.
