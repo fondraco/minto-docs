@@ -1,7 +1,7 @@
 ---
 title: "Create email templates and a signature"
 description: "Save texts you send often, let Minto fill in names and dates, and set your signature"
-last_reviewed: 2026-12-29
+last_reviewed: 2026-12-30
 ---
 
 A template is a text you start an email from. Put fields in it, such as the
@@ -17,19 +17,25 @@ contact's first name or the internship's dates, and Minto fills them in each tim
 
 <Steps>
   <Step title="Open the templates">
-    In the sidebar, select **Settings**, then select **Email templates**.
+    In the sidebar, select **Settings**, then select **Email templates and signature**.
   </Step>
   <Step title="Start a template">
-    Select **New template**. To start from an existing one, select **Duplicate** on its
-    row or in the row's menu instead.
+    Select **New template**. To start from an existing one, open the menu at the end of
+    its row, then select **Duplicate**.
   </Step>
   <Step title="Name it">
-    Enter a **Name** and choose the **Language** (English or Czech). Dates in the email
-    are written in that language.
+    Enter a **Name** and choose the **Language**. Dates in the email are written in that
+    language. Minto doesn't translate the text.
   </Step>
-  <Step title="Optional: Share it with the team">
-    If you're a Firm Admin, choose **Everyone in the agency** under **For**. You can't
-    change this later.
+  <Step title="Say who it's for">
+    If you're a Firm Admin, choose **Only me** or **Everyone in the agency** under
+    **For**. You can't change this later. Other roles always create templates for
+    themselves.
+  </Step>
+  <Step title="Optional: Set the use and the folder">
+    Under **Use for**, choose **Offer to a firm** or **Reminder** if Minto should start
+    share link emails with this template. Under **Folder**, choose a folder or type a
+    new name.
   </Step>
   <Step title="Write the text">
     Enter the **Subject** and the text. Where a detail belongs, select **Insert field**
@@ -58,17 +64,34 @@ If a detail isn't known when you write an email, Minto lists it next to **Missin
 and never sends an empty field. The **Internship** fields are only known when you
 write from an internship or send a share link.
 
-## Use Minto's own templates
+## Change the starter templates
 
-Minto comes with three templates: **Simple email**, **Intern offer** and **Intern offer
-reminder**. Each one is also there in Czech, with a Czech name. You can't change them,
-but you can duplicate them and change the copy.
+Your organization starts with three templates in English: **Simple email**, **Intern
+offer** and **Intern offer reminder**. Organizations in the Czech Republic also get them
+in Czech. They're under **Agency** and belong to your organization, so a Firm Admin can
+change or delete them.
+
+## Choose the template for share link emails
+
+An email with a share link starts with a template by itself. The first email starts with
+an **Offer to a firm**. If you've already emailed the link to that person, it starts
+with a **Reminder**. Minto chooses in this order:
+
+1. the template you used last for this
+2. a template of your own with this use
+3. a template of your organization with this use
+
+## Find a template
+
+To find a template, search for a word in its name or text, or use the **Folder** filter.
+A folder exists as long as a template is in it. To rename one, change the folder on each
+of its templates.
 
 ## Change or delete a template
 
-At the end of the template's row, open the menu (three dots), then select **Edit** or
-**Delete**. Emails
-you already sent don't change.
+To change a template, select it, make your changes, then select **Save**. To delete it,
+open the menu at the end of its row (three dots), select **Delete**, then confirm.
+Emails you already sent don't change.
 
 ## Set your signature
 
@@ -77,10 +100,11 @@ it's your name, your organization and your phone number.
 
 <Steps>
   <Step title="Open your signature">
-    On the **Email templates** page, under **Signature**, select **Edit**.
+    In the sidebar, select **Settings**, then select **Email templates and signature**.
+    Under **Signature**, select **Edit**.
   </Step>
   <Step title="Change it">
-    Write what you want. To have no signature, delete all the text. Minto's own
+    Write what you want. To have no signature, delete all the text. The starter
     templates then still end with your name, organization and, for the offers, your
     phone number.
   </Step>
@@ -94,19 +118,22 @@ isn't used in emails sent from Minto.
 
 ## Result
 
-Your templates are listed under **Mine**, and shared ones under **Agency**. When
-you write an email, select **Template** to use one. See
-[Write and answer emails](/how-to/write-an-email).
+Your templates are listed under **Mine**, and shared ones under **Agency**, sorted into
+their folders. When you write an email, select **Template** to use one. See [Write and
+answer emails](/how-to/write-an-email).
 
 ## Troubleshooting
 
 **You can't change a template.**
-It has a lock because it's one of Minto's, or it's shared and you aren't a Firm
-Admin. Select **Duplicate** to make your own copy.
+It has a lock because it's shared and you aren't a Firm
+Admin. To make your own copy, select **Duplicate**.
 
 **"The signature is too long."**
 Shorten it. Text copied from Word or Outlook can contain a lot of hidden
 formatting, so try typing it instead.
+
+**"Choose who the template is for."**
+Under **For**, choose **Only me** or **Everyone in the agency**.
 
 **"The template has no text yet."**
 Write something in the text before you save.
