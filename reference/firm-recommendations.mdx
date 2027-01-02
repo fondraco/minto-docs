@@ -1,107 +1,103 @@
 ---
 title: "Firm recommendations"
-description: "Why a firm appears under Recommended, why one you'd expect is missing, and how to tune it"
-last_reviewed: 2026-12-29
+description: "Why a firm is recommended for an internship, what its label means, and how the order works"
+last_reviewed: 2027-01-02
 ---
 
-When you log a call, the firm picker offers a **Recommended** list rather than
-all your firms. This page explains why a firm is or isn't there.
+When you look for host firms for an internship, Minto recommends some of them and puts
+the most likely ones first. You see this list in two places: under **To ask** on the
+**Firms** page, and under **Recommended** when you log a call. See [Find firms to
+ask](/how-to/find-firms-to-ask).
 
 ## What gets a firm recommended
 
-A firm appears under **Recommended** when:
+A firm is recommended when all of this is true:
 
-- **Its fields of expertise overlap the internship's.** This is the main filter. A firm
-  with none recorded is never recommended, however suitable it is. If the internship has
-  none, no firm is recommended.
-- **It hasn't already been called for this internship.** Once you log a call against
-  this internship, the firm drops off the list so nobody calls twice. Calls against
-  *other* internships don't exclude it.
+- **It has a matching field of expertise, or it had your interns before.** A firm without
+  either is never recommended, however suitable it is.
+- **Nobody has asked it for this internship yet.** Once you log a call for this
+  internship, the firm leaves the list, so nobody calls twice. Calls for *other*
+  internships don't matter.
 - **It isn't marked Don't contact**, and isn't deactivated.
 
-Ordering is then: firms whose fields match, cold streaks pushed down, and the
-firm's rating for this internship. How recently you spoke is shown but isn't
-sorted on.
+You choose a firm's fields of expertise when you add it. You can change them on its
+page, under **Edit**. See [Add a host
+firm](/how-to/add-a-host-firm#change-the-fields-of-expertise).
 
-To find other firms, switch to **All firms** and search by name, contact,
-workplace, field of expertise or address. At first, **All firms** also hides firms
-you've already called for this internship and firms marked **Don't contact**. Switch
-off **Hide already called** and **Hide do-not-contact** to see them. Deactivated
-firms are never listed.
+## The order of the list
 
-"FOE" in the firm list means field of expertise. **Only FOE match** shows firms whose
-fields match the internship.
+1. firms with a matching field that had your interns before
+2. firms with a matching field that never had your interns
+3. firms of other fields that had your interns in the last 12 months
+4. firms of other fields that had your interns longer ago
 
-You set a firm's fields of expertise on its page, under **Edit**. See
-[Add a host firm](/how-to/add-a-host-firm#set-the-fields-of-expertise).
+On the **Firms** page, the headings **Right field** and **Other fields** separate them.
+
+Within each group, the order follows the firm's answers so far. Every internship it
+agreed to or had interns for counts for it. Every no, and every call or email that nobody
+answered, counts against it. Older answers count less.
+
+Near the top there are also up to two firms with a matching field that nobody has ever
+asked. Otherwise, you'd always call the same firms.
 
 ## What the labels mean
 
-**Call**, **Follow-up** and the label for **Don't contact** only appear under **All
-firms**. Some firms have no label.
+The label says how likely the firm is to say yes. To see the reason, point at it.
 
 | Label | What it tells you |
 |---|---|
-| **Strong call** | The fields match, and the firm has had interns placed there or said yes recently. |
-| **Call** | The firm has had interns placed there, but the fields don't match. |
-| **Fresh lead** | The fields match, and nobody has called the firm yet. |
-| **Try again** | The fields match, and you've called before, but the firm has never hosted. |
-| **Follow-up** | The firm's last answer for this internship is still open. |
-| **Skip** | The firm is marked **Don't contact**, or it's a cold streak. |
+| **Likely yes** | The field matches, and the firm said yes often or recently. |
+| **Maybe** | The firm said yes before, but less often, longer ago, or in another field. |
+| **Never asked** | Nobody has called the firm yet, and it never had your interns. |
+| **Unlikely** | The firm never said yes, or its no's and unanswered calls weigh more. |
+| **Follow-up** | The firm still owes you an answer for this internship. |
+
+Firms that already said yes or no for this internship, and firms marked **Don't
+contact**, have no label.
+
+## Find other firms
+
+On the **Firms** page, search or choose a field of expertise. When you log a call, select
+**All firms**. At first, **All firms** hides firms you've already called for this
+internship and firms marked **Don't contact**. Switch off **Hide already called** and
+**Hide do-not-contact** to see them. Deactivated firms are never listed.
+
+"FOE" in the list means field of expertise. **Only FOE match** shows firms whose fields
+match the internship.
 
 ## Cold streaks
 
-A firm you've called repeatedly that never says yes moves down the list and gets
-the label **Skip**, with a snowflake in its history. This keeps your team from
-calling the same firms in vain every season.
+When you log a call, a snowflake marks a firm that you've called often without a yes.
+It's only a warning and doesn't change the order.
 
-A firm has to fail **both** checks to count as a cold streak:
+A firm gets the snowflake when both checks are true:
 
 | Check | Default | What it means |
 |---|---|---|
-| **Lookback window** | 24 months | How far back to look. A firm that said **Yes, takes interns** inside this window stays warm. |
-| **Calls before silence counts** | 5 lifetime calls | How many times you must have tried before silence means anything. |
+| **Lookback window** | 24 months | You called the firm in this time, and it never said **Yes, takes interns**. |
+| **Calls before silence counts** | 5 calls | You've called the firm at least this many times in total. |
 
-Two things follow that aren't obvious:
+A **Firm Admin** can change both numbers under **Settings** > **Firm call policy**. Three
+sample firms there show the effect before you select **Save**. A shorter window or a
+lower number of calls marks firms sooner.
 
-- **Silence alone is never a streak.** A firm you've called twice with no result
-  hasn't been properly tried yet — you've called it fewer times than the threshold.
-- **A firm with no calls at all inside the window doesn't get the badge**, though
-  it is still sorted downwards if it's over the lifetime threshold. So a firm you
-  called heavily years ago sits low in the list without being labelled a cold
-  streak.
-
-## Tuning it
-
-A Firm Admin can change both numbers under **Settings** > **Firm call policy**.
-The page scores three sample firms against your current settings and updates as
-you adjust them, so you can see the effect before you select **Save**.
-
-- **A shorter lookback** (say 12 months) flags firms sooner. Last year's wins
-  still count; the year before doesn't.
-- **A longer lookback** (say 36 months) is more forgiving, and suits longer
-  sales cycles.
-- **Raising the call threshold** only flags firms you've genuinely pushed.
-  Lowering it flags them sooner.
-
-<Frame caption="The firm call policy settings, with a live preview of how three sample firms would be scored.">
+<Frame caption="The firm call policy settings, with three sample firms that show the effect.">
   <img
     src="/images/screens/settings-firm-call-policy.png"
-    alt="The Minto firm call policy settings showing the lookback window, lifetime call threshold, and a preview of three scored sample firms."
+    alt="The Minto firm call policy settings with the lookback window, the number of calls, and a preview of three sample firms."
   />
 </Frame>
 
 ## Troubleshooting
 
-**"No recommended firms — they're all already called or no FOE matches."**
-The internship has no field of expertise, every suitable firm has been called for it, no
-firm has a matching field, or the others are marked **Don't contact**. Use **All firms**
-to search directly.
+**A firm you expected isn't recommended.**
+Check its fields of expertise first, then whether it's marked **Don't contact** or
+deactivated. If somebody already called it for this internship, it's under another tab on
+the **Firms** page.
 
-**A firm you place with every year is marked as a cold streak.**
-You've called it inside the lookback window without a positive outcome, and it's
-over the lifetime-call threshold. Logging the call that actually secured the
-placement, with the answer **Yes, takes interns**, clears it.
+**A firm is marked Unlikely although it had interns.**
+Its last yes was long ago, or it has said no or not answered since.
 
 **A firm keeps reappearing after you've called it.**
-The call wasn't logged. Only a recorded call removes a firm from the list.
+The call wasn't logged, or it was logged for another internship. Only a call for this
+internship removes the firm from the list.
