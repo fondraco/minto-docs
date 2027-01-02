@@ -18,6 +18,7 @@ A firm is recommended when all of this is true:
 - **Nobody has asked it for this internship yet.** Once you log a call for this
   internship, the firm leaves the list, so nobody calls twice. Calls for *other*
   internships don't matter.
+- **It isn't connected to this internship yet.**
 - **It isn't marked Don't contact**, and isn't deactivated.
 
 You choose a firm's fields of expertise when you add it. You can change them on its
@@ -37,30 +38,32 @@ Within each group, the order follows the firm's answers so far. Every internship
 agreed to or had interns for counts for it. Every no, and every call or email that nobody
 answered, counts against it. Older answers count less.
 
-Near the top there are also up to two firms with a matching field that nobody has ever
-asked. Otherwise, you'd always call the same firms.
+Near the top there are also up to two firms with a matching field and a phone number or
+email address that nobody has ever asked. Otherwise, you'd always call the same firms.
 
 ## What the labels mean
 
-The label says how likely the firm is to say yes. To see the reason, point at it.
+The label says how likely the firm is to say yes. With a mouse, point at the label to
+see the reason.
 
 | Label | What it tells you |
 |---|---|
-| **Likely yes** | The field matches, and the firm said yes often or recently. |
-| **Maybe** | The firm said yes before, but less often, longer ago, or in another field. |
+| **Likely yes** | The field matches, and the firm said yes more than once, not long ago. |
+| **Maybe** | The firm said yes before, but only once, longer ago, in another field, or with some no's. |
 | **Never asked** | Nobody has called the firm yet, and it never had your interns. |
-| **Unlikely** | The firm never said yes, or its no's and unanswered calls weigh more. |
-| **Follow-up** | The firm still owes you an answer for this internship. |
+| **Unlikely** | The firm never said yes, or its no's and unanswered calls count more than its yeses. |
+| **Follow-up** | The firm still owes you an answer for this internship. You see it in the other lists, not among the recommended firms. |
 
 Firms that already said yes or no for this internship, and firms marked **Don't
 contact**, have no label.
 
 ## Find other firms
 
-On the **Firms** page, search or choose a field of expertise. When you log a call, select
-**All firms**. At first, **All firms** hides firms you've already called for this
-internship and firms marked **Don't contact**. Switch off **Hide already called** and
-**Hide do-not-contact** to see them. Deactivated firms are never listed.
+On the **Firms** page, search or choose a field of expertise. **To ask** then also shows
+firms that aren't recommended, but never firms marked **Don't contact**. When you log a
+call, select **All firms**. At first, **All firms** hides firms you've already called
+for this internship and firms marked **Don't contact**. Switch off **Hide already
+called** and **Hide do-not-contact** to see them. Deactivated firms are never listed.
 
 "FOE" in the list means field of expertise. **Only FOE match** shows firms whose fields
 match the internship.
@@ -74,8 +77,8 @@ A firm gets the snowflake when both checks are true:
 
 | Check | Default | What it means |
 |---|---|---|
-| **Lookback window** | 24 months | You called the firm in this time, and it never said **Yes, takes interns**. |
-| **Calls before silence counts** | 5 calls | You've called the firm at least this many times in total. |
+| **Lookback window (months)** | 24 | You called the firm in this time, and it didn't say **Yes, takes interns** in this time. |
+| **Calls before silence counts (lifetime)** | 5 | You've called the firm at least this many times in total. |
 
 A **Firm Admin** can change both numbers under **Settings** > **Firm call policy**. Three
 sample firms there show the effect before you select **Save**. A shorter window or a
@@ -91,12 +94,14 @@ lower number of calls marks firms sooner.
 ## Troubleshooting
 
 **A firm you expected isn't recommended.**
-Check its fields of expertise first, then whether it's marked **Don't contact** or
-deactivated. If somebody already called it for this internship, it's under another tab on
-the **Firms** page.
+Check its fields of expertise first, then
+whether it's marked **Don't contact** or deactivated. If somebody already called it for
+this internship, or it's connected to it, it's under another tab on the **Firms** page.
 
 **A firm is marked Unlikely although it had interns.**
-Its last yes was long ago, or it has said no or not answered since.
+Its no's and unanswered calls
+count more than its yeses. A yes from long ago counts only a little, so a few unanswered
+calls can be enough.
 
 **A firm keeps reappearing after you've called it.**
 The call wasn't logged, or it was logged for another internship. Only a call for this
