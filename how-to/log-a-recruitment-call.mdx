@@ -1,7 +1,7 @@
 ---
 title: "Log a recruitment call"
 description: "Record what a host firm said, how many interns it takes, and when to call again"
-last_reviewed: 2026-12-29
+last_reviewed: 2027-01-02
 ---
 
 Recruitment calls are how you find host firms for an internship's interns. You
@@ -11,6 +11,9 @@ can see who was asked and what they said.
 Logging a yes does more than keep notes. When you record how many interns a firm
 takes, Minto connects that firm to the internship, ready for you to place interns
 there.
+
+To go through many firms one after another, start from [Find firms to ask for an
+internship](/how-to/find-firms-to-ask).
 
 ## Before you begin
 
@@ -27,29 +30,29 @@ there.
     **Calls**.
   </Step>
   <Step title="Choose the firm">
-    Select **New Call**, then select a firm. **Recommended** lists firms that
-    suit this internship and haven't been called for it yet. **All firms**
-    searches your whole list. The labels, such as **Strong call**, are explained in
-    [Firm recommendations](/reference/firm-recommendations#what-the-labels-mean).
+    Select **New Call**, then select a firm. **Recommended** lists firms that suit this
+    internship and haven't been called for it yet. **All firms** searches your whole
+    list. The labels, such as **Likely yes**, are explained in [Firm
+    recommendations](/reference/firm-recommendations#what-the-labels-mean).
   </Step>
   <Step title="Optional: Say who you spoke with">
-    Under **Who did you speak with?**, choose the person. If they aren't there,
-    select **+ Add a person**, enter at least a **Last Name**, then select **Create
-    employee**. The new person is then selected in the call.
+    Under **Who did you speak with?**, choose the person. If they aren't there, select
+    **+ Add a person**, enter at least a **Last Name**, then select **Create employee**.
+    The new person is then selected in the call.
   </Step>
   <Step title="Record the answer">
-    Under **What did they say?**, select one of the answers. See
-    [Choose the right answer](#choose-the-right-answer).
+    Under **What did they say?**, select one of the answers. See [Choose the right
+    answer](#choose-the-right-answer).
+  </Step>
+  <Step title="Optional: Add a note">
+    In **Note**, write what a colleague should know before calling this firm again, for
+    example "wants to see CVs first".
   </Step>
   <Step title="Fill in what the answer asks for">
     - After **Yes, takes interns**, enter a number under **How many interns?**
-      A firm with several workplaces has one row for each workplace.
-    - After an open answer (not yes and not no), choose when to call again under
-      **Ring back on**. This is optional.
-  </Step>
-  <Step title="Optional: Add a note">
-    In **Note**, write what a colleague should know before calling this firm
-    again, for example "wants to see CVs first".
+      A firm with several workplaces has one row for each workplace. Minto shows how
+      many places other calls already brought.
+    - After any answer that isn't a yes or a no, you can choose when to call again under **Ring back on**, or **Ask again on** after an email.
   </Step>
   <Step title="Save the call">
     Select **Save**.
@@ -60,7 +63,7 @@ If you're logging an earlier call, select **Change** next to **Called today** at
 the bottom of the form and set the date and time. The date can't be in the
 future.
 
-<Frame caption="The call form. The fields under the answers change with the answer you select.">
+<Frame caption="The call form. The fields under the note change with the answer you select.">
   <img
     src="/images/screens/call-form.png"
     alt="The Minto call form for a host firm, with the answers under What did they say and a Ring back on date."
@@ -77,12 +80,12 @@ future.
 | **Nobody answered** | You couldn't reach anyone. | The firm becomes an open follow-up. |
 | **Emailed, no reply yet** | You wrote to them and are waiting. | The firm becomes an open follow-up. |
 | **Not this time** | They said no for this internship. | The firm isn't a follow-up any more. |
-| **Don't contact again** | They asked you to stop. | The refusal is recorded, but the firm can still be suggested for other internships. |
+| **Don't contact again** | They asked you to stop. | The firm is marked **Don't contact**, so Minto doesn't recommend it for any internship. |
 
 <Warning>
-**Don't contact again** records one answer. To stop suggesting the firm for every
-internship, also turn on **Don't contact** on the firm's page. See
-[Manage a host firm](/how-to/manage-a-host-firm).
+Changing or deleting the call doesn't remove the mark **Don't contact**. To allow calls
+again, switch off **Don't contact** on the firm's page. See [Manage a host
+firm](/how-to/manage-a-host-firm).
 </Warning>
 
 ## See every call
@@ -94,21 +97,24 @@ read calls there: log and change them from the internship or from the firm's pag
 
 ## Result
 
-Minto shows **Call saved**, and the call appears in the internship's list.
+Minto shows **Call saved**, and the call appears in the internship's list. After **Don't
+contact again**, the message also says that the firm is marked **Don't contact**.
 
-After an open answer, Minto can also offer to create a share link, so the firm
-can look at your interns while it decides. Select **Create share link**, or
-select **Done** to skip it. This needs a plan with share links.
+After **Has to think about it** and **Emailed, no reply yet**, Minto can also offer to
+create a share link, so the firm can look at your interns while it decides. Select
+**Create share link**, or select **Done** to skip it. After other open answers, you can
+still select **Create share link** in the internship's list of calls. This needs a plan
+with share links.
 
 On the internship's **Calls**, Minto collects the open answers in a box. See
 [Follow up on calls](/how-to/follow-up-on-calls).
 
 ## Troubleshooting
 
-**"No recommended firms — they're all already called or no FOE matches."**
-You've called every suitable firm, or your firms have no matching field of
-expertise ("FOE"). Select **All firms** to search directly. See
-[Firm recommendations](/reference/firm-recommendations).
+**"No firm left to recommend. Search to see others."**
+You've called every suitable firm, or none of your firms has a matching field of
+expertise. Select **Show all firms** to search directly. See [Firm
+recommendations](/reference/firm-recommendations).
 
 **A firm is missing from All firms.**
 **Hide already called** and **Hide do-not-contact** are on at first. Turn them
@@ -118,8 +124,14 @@ off to see those firms. Deactivated firms are never listed.
 A yes needs a number. If they haven't decided how many, select **Has to think
 about it** and log a new call when they know.
 
-**"That's 4, but only 3 are planned for this internship."**
-The text is red, but it's only a warning. You can still save.
+**"With this call: 3 offered, 2 planned."**
+The text turns amber when firms offer more places than you planned. It's only a warning.
+You can still save, for example to have a place in reserve.
+
+**A workplace is marked Deactivated in a saved call.**
+The firm agreed to places there
+before somebody deactivated the workplace. They still count. To take them back, enter 0,
+then select **Save**.
 
 **The same firm keeps coming up under Recommended.**
 Nobody logged the call for this

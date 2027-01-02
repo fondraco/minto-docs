@@ -1,7 +1,7 @@
 ---
 title: "Internships list"
 description: "What the columns, filters and views of the internships list show, and why an internship can be missing"
-last_reviewed: 2026-12-29
+last_reviewed: 2027-01-02
 ---
 
 The internships list is the first page you see after signing in. It shows how far
@@ -24,18 +24,32 @@ agreed to two of three planned interns, and one of them has a place.
 
 - `~` and amber mark a preliminary date.
 - The small text under the dates, such as "in 3 weeks", turns amber 30 days before the
-  start and red 7 days before.
+  start and red 7 days before. Rejected and To Be Rescheduled internships don't show it.
 - From three days before a flight, the column shows when the group arrives or departs.
   This needs an airport and a flight number.
 
+## Current and past internships
+
+| Tab | What it shows |
+|---|---|
+| **Current** | Requested, To Be Rescheduled, Approved, Prepared and Running internships. The list opens here. |
+| **Past** | Finished, Rejected and Expired internships, the latest first. |
+| **All** | Both. Current ones come first. |
+
+The number on a tab is how many internships it has. During a search or with a filter, it
+counts only the matches.
+
 ## Filters
 
-**Status** and **Responsible** are always visible. Select **Filter** for the type,
-organization, field of expertise and dates.
+**Responsible** is always visible. Select **Filter** for the status, type, organization,
+field of expertise and dates.
 
-The list starts with four statuses: Requested, Approved, Prepared and Running. To
-see Rejected, To Be Rescheduled, Finished or Expired internships, change the
-**Status** filter. **Clear all** brings back the four statuses.
+A search or a **Status** filter looks through current and past internships, whichever
+tab you're on. Past ones are grey, under the heading **Past**. When you remove the
+search, the list goes back to your tab.
+
+The **Dates** filter shows every internship that takes place in the period, also one
+that started before it and is still running. The first and the last day count.
 
 The search looks at names, codes, fields of expertise, interns and connected host
 firms.
@@ -48,16 +62,29 @@ firms.
 | **Module Doneness** | How complete each part is, such as arrival or meal tickets. **N/A** means the part is switched off. |
 | **Gantt** | A calendar of internships as bars. A dashed bar has preliminary dates. |
 
-The Gantt view shows internships that **start** in the next 12 months, and no more than 20
-of them. To see others, change the **Dates** filter.
+## The Gantt view
+
+The Gantt view opens with last month in view, so you see who is here now and who comes
+next. Scroll to see other months, or use the buttons above the names: **Earlier**,
+**Later**, **Today**, and the month to go to any month. Select a name or a bar to open
+the internship.
+
+**People here per week** shows how many people are here on the fullest day of each week.
+Before an internship starts, the planned number counts if it's higher than the number of
+interns. Filters and the search change these numbers too. Rejected, Expired and To Be
+Rescheduled internships are never counted.
+
+The view has no tabs. At first it shows Requested, Approved, Prepared, Running and
+Finished internships. Use the **Status** filter for the others.
 
 ## Troubleshooting
 
 **An internship is missing.**
-Check the **Status** filter first. The **Dates** filter only looks at the start
-date.
+If you see **Clear all**, select it first. Then select
+**All**. The list shows 20 internships on a page, so also search for the name. If you
+still can't find it, a colleague may have deleted it.
 
 **An internship isn't in the Gantt view.**
-It has already started, it starts in more than 12 months, or it has no dates yet. To see
-one that has started, set an earlier start in the **Dates** filter. If more than 20
-internships match, use the filters to narrow them down.
+It has no dates yet, it's in a month you
+haven't scrolled to, or a filter hides it. Rejected, To Be Rescheduled and Expired
+internships are hidden at first.

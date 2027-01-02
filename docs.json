@@ -31,7 +31,8 @@
         "pages": [
           "index",
           "get-started/create-your-account",
-          "get-started/key-concepts"
+          "get-started/key-concepts",
+          "how-to/search-minto"
         ]
       },
       {
@@ -61,6 +62,7 @@
         "icon": "map-pin",
         "expanded": true,
         "pages": [
+          "how-to/find-firms-to-ask",
           "how-to/log-a-recruitment-call",
           "how-to/follow-up-on-calls",
           "how-to/share-interns-with-a-firm",
